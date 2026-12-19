@@ -1,5 +1,5 @@
 /* ===== YB Digiora — v6 =====  CONFIG (modifiable facilement) */
-const WA = "224669690907";                       // numéro WhatsApp (wa.me)
+const WA = "224615434488";                       // numéro WhatsApp (wa.me)
 const FACEBOOK_URL = "https://www.facebook.com/share/1FCrgtTNfP/";
 const PAGE_SIZE = 6;
 const CATEGORIES = {audience:"Croissance de l'audience", pages:"Performances de la page", publications:"Performances des publications", contenus:"Exemples de contenus"};
