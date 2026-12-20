@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0B1F3A">
+<title>Mon planning Ramadan 2027</title>
+<style>
+:root{--n:#0B1F3A;--g:#C9A24B;--t:#1d2433;--s:#6a7386}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--t);background:#f5f3ee;-webkit-tap-highlight-color:transparent}
+header{background:var(--n);color:#fff;padding:22px 16px 18px;text-align:center}
+header .m{color:var(--g);font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:600}
+h1{margin:6px 0 4px;font-size:24px}
+header p{margin:6px auto 0;max-width:460px;color:#c9d1e0;font-size:14px;line-height:1.45}
+.bar{position:sticky;top:0;z-index:5;background:var(--n);padding:10px 16px 12px;border-top:1px solid #1d3558}
+.bar .l{display:flex;justify-content:space-between;color:#fff;font-size:13px;margin-bottom:6px}
+.bar .l b{color:var(--g)}
+.track{height:8px;background:#26406b;border-radius:8px;overflow:hidden}
+.fill{height:100%;width:0;background:var(--g);transition:width .3s}
+main{max-width:520px;margin:0 auto;padding:14px 12px 30px}
+.tip{font-size:13px;color:var(--s);line-height:1.45;margin:0 4px 14px}
+.day{background:#fff;border:1.5px solid var(--n);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.dh{background:var(--n);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:8px 12px;font-weight:700}
+.dh span{color:var(--g);font-weight:400;font-size:12px}
+.dh .ok{background:var(--g);color:var(--n);border-radius:10px;padding:1px 8px;font-weight:700;font-size:12px}
+.db{padding:10px 10px 12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+label.c{display:flex;align-items:center;gap:7px;border:1px solid #d9cfb4;border-radius:9px;padding:8px 10px;font-size:15px;cursor:pointer;user-select:none;min-height:42px}
+label.c input{appearance:none;-webkit-appearance:none;width:22px;height:22px;margin:0;border:2px solid var(--n);border-radius:5px;background:#fff;display:grid;place-content:center;flex:none}
+label.c input:checked{background:var(--g);border-color:var(--g)}
+label.c input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+label.c:has(input:checked){background:#fbf6ea;border-color:var(--g)}
+.lbl{color:#8a6a22;font-weight:600}
+.txt{font-size:14px;line-height:1.45;margin:4px 2px 6px}
+label.ba{width:100%}
+footer{text-align:center;padding:10px 16px 30px;color:var(--s);font-size:13px}
+button{font:inherit;border:1.5px solid #b3412e;color:#b3412e;background:#fff;border-radius:10px;padding:10px 16px;margin-top:6px}
+.saved{font-size:12px;color:var(--s);text-align:center;margin:0 0 10px}
+</style></head><body>
+<header><div class="m">Ramadan 1448</div><h1>Mon planning de 30 jours</h1>
+<p>Touchez une case pour la cocher. Vos cases restent enregistrées sur ce téléphone, même si vous fermez la page.</p></header>
+<div class="bar"><div class="l"><span>Progression</span><span><b id="n">0</b> / 270 cases</span></div><div class="track"><div class="fill" id="f"></div></div></div>
+<main>
+<p class="tip">Ce planning accompagne le guide « Mon Ramadan 2027 ». Les numéros d'invocation renvoient à la partie 10 du guide. Version allégée du Coran : lisez la moitié du juz du jour. Une case vide n'est pas un échec : reprenez le lendemain.</p>
+<p class="saved">Les cases sont gardées dans ce navigateur. Utilisez toujours le même téléphone et le même navigateur.</p>
+<div id="days"></div>
+<footer><p>Ramadan moubârak.</p><button id="reset" type="button">Tout décocher</button></footer>
+</main>
+<script>
+var DAYS=[{"d": 1, "inv": "n°1", "tag": "Début du mois", "ba": "Appelez votre mère ou votre père, juste pour prendre des nouvelles."}, {"d": 2, "inv": "n°2", "tag": "Début du mois", "ba": "Offrez de l'eau fraîche ou quelques dattes à la mosquée pour l'iftar."}, {"d": 3, "inv": "n°3", "tag": "Début du mois", "ba": "Souriez et saluez le premier les gens que vous croisez."}, {"d": 4, "inv": "n°4", "tag": "", "ba": "Aidez à préparer l'iftar à la maison, sans qu'on vous le demande."}, {"d": 5, "inv": "n°5", "tag": "", "ba": "Au marché ou dans les embouteillages, restez calme, même si on vous provoque."}, {"d": 6, "inv": "n°6", "tag": "", "ba": "Partagez un plat d'iftar avec un voisin."}, {"d": 7, "inv": "n°7", "tag": "", "ba": "Rendez visite à un malade ou appelez-le."}, {"d": 8, "inv": "n°8", "tag": "", "ba": "Pardonnez à quelqu'un qui vous a blessé."}, {"d": 9, "inv": "n°9", "tag": "", "ba": "Donnez une aumône, même petite, à une personne dans le besoin."}, {"d": 10, "inv": "n°10", "tag": "", "ba": "Remboursez une petite dette, ou fixez une date pour le faire."}, {"d": 11, "inv": "n°11", "tag": "", "ba": "Appelez un parent au village que vous n'avez pas eu depuis longtemps."}, {"d": 12, "inv": "n°12", "tag": "", "ba": "Apprenez une nouvelle invocation de ce guide à un enfant."}, {"d": 13, "inv": "n°13", "tag": "", "ba": "Rangez et nettoyez un coin de la mosquée ou de la cour."}, {"d": 14, "inv": "n°14", "tag": "", "ba": "Ne dites aucune médisance de toute la journée."}, {"d": 15, "inv": "n°15", "tag": "", "ba": "Aidez un élève ou un étudiant dans ses révisions."}, {"d": 16, "inv": "n°16", "tag": "", "ba": "Offrez le repas de l'iftar à un talibé ou à une personne seule."}, {"d": 17, "inv": "n°17", "tag": "", "ba": "Faites une invocation sincère pour un ami, sans qu'il le sache."}, {"d": 18, "inv": "n°18", "tag": "", "ba": "Aidez une personne âgée : courses, eau, transport."}, {"d": 19, "inv": "n°19", "tag": "", "ba": "Réconciliez deux personnes fâchées, avec douceur."}, {"d": 20, "inv": "n°20", "tag": "", "ba": "Ne gaspillez rien : gardez ou partagez les restes de l'iftar."}, {"d": 21, "inv": "n°3 (Nuit du Destin) + n°1", "tag": "10 dernières nuits", "ba": "Donnez de votre temps à la mosquée (accueil, eau, rangement)."}, {"d": 22, "inv": "n°3 (Nuit du Destin) + n°2", "tag": "10 dernières nuits", "ba": "Envoyez un message d'encouragement à quelqu'un qui traverse une épreuve."}, {"d": 23, "inv": "n°3 (Nuit du Destin) + n°3", "tag": "10 dernières nuits", "ba": "Faites votre travail avec honnêteté et ponctualité, pour Allah."}, {"d": 24, "inv": "n°3 (Nuit du Destin) + n°4", "tag": "10 dernières nuits", "ba": "Offrez un petit cadeau à un membre de votre famille."}, {"d": 25, "inv": "n°3 (Nuit du Destin) + n°5", "tag": "10 dernières nuits", "ba": "Préparez votre Zakat al-Fitr et celle des personnes à votre charge."}, {"d": 26, "inv": "n°3 (Nuit du Destin) + n°6", "tag": "10 dernières nuits", "ba": "Lisez une sourate avec sa traduction et réfléchissez à son sens."}, {"d": 27, "inv": "n°3 (Nuit du Destin) + n°7", "tag": "10 dernières nuits", "ba": "Passez une partie de la nuit en prière et en invocations."}, {"d": 28, "inv": "n°3 (Nuit du Destin) + n°8", "tag": "10 dernières nuits", "ba": "Aidez une famille pauvre à préparer l'Aïd."}, {"d": 29, "inv": "n°3 (Nuit du Destin) + n°9", "tag": "10 dernières nuits", "ba": "Remerciez ceux qui vous ont aidé pendant le mois."}, {"d": 30, "inv": "n°3 (Nuit du Destin) + n°10", "tag": "10 dernières nuits", "ba": "Écrivez vos objectifs pour après le Ramadan (dernière page)."}];
+var KEY="planning-ramadan-2027";
+var st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){st={}}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function cb(id,label,cls){return '<label class="c'+(cls?' '+cls:'')+'"><input type="checkbox" data-k="'+id+'"'+(st[id]?' checked':'')+'><span>'+label+'</span></label>'}
+var h="";
+DAYS.forEach(function(x){var d=x.d,p="j"+d+"-";
+h+='<section class="day" id="jour'+d+'"><div class="dh">Jour '+d+' <span id="t'+d+'">'+x.tag+'</span></div><div class="db">'+
+'<div class="row">'+cb(p+"jeune","Jeûne")+cb(p+"tarawih","Tarawih")+cb(p+"coran","Coran : juz "+d)+'</div>'+
+'<div class="row">'+cb(p+"soubh","Soubh")+cb(p+"zohr","Zohr")+cb(p+"asr","Asr")+cb(p+"maghrib","Maghrib")+cb(p+"icha","Icha")+'</div>'+
+'<p class="txt"><span class="lbl">Invocation :</span> '+esc(x.inv)+'</p>'+
+'<div class="row">'+cb(p+"action",'<span class="lbl">Bonne action :</span> '+esc(x.ba),"ba")+'</div></div></section>';});
+document.getElementById("days").innerHTML=h;
+function upd(){var n=0;for(var k in st)if(st[k])n++;document.getElementById("n").textContent=n;document.getElementById("f").style.width=(n/270*100)+"%";
+DAYS.forEach(function(x){var c=0;for(var k in st)if(st[k]&&k.indexOf("j"+x.d+"-")===0)c++;var t=document.getElementById("t"+x.d);t.className=c===9?"ok":"";t.textContent=c===9?"Complet ✓":x.tag;});}
+document.addEventListener("change",function(e){var k=e.target.getAttribute("data-k");if(!k)return;if(e.target.checked)st[k]=1;else delete st[k];try{localStorage.setItem(KEY,JSON.stringify(st))}catch(err){}upd();});
+document.getElementById("reset").onclick=function(){if(confirm("Décocher toutes les cases des 30 jours ?")){st={};try{localStorage.removeItem(KEY)}catch(e){}document.querySelectorAll("input[data-k]").forEach(function(i){i.checked=false});upd();}};
+upd();
+</script></body></html>
