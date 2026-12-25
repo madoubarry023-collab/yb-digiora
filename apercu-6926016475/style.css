@@ -118,6 +118,7 @@ dialog::backdrop{background:rgba(7,26,61,.55)}
 .m-btns>.m-wa:not(.tag){background:var(--blue);color:#fff}
 .m-posts{display:grid;grid-template-columns:repeat(3,1fr);gap:.4em;padding:0 1em;margin-top:.9em}
 .m-posts svg{border-radius:.7em;width:100%}
+.m-wide{grid-column:1/-1}
 .m-logo .tag{--in:1.55}
 .tag{position:absolute;top:50%;right:calc(100% - var(--dot,16px));width:calc(var(--tagw) + var(--in,.55)*var(--u) + var(--dot,16px));display:flex;align-items:center;gap:.45em;transform:translateY(-50%);color:#fff;font:700 max(14px,calc(var(--u)*.95))/1.15 var(--disp)}
 .tag::after{content:"";flex:1;min-width:.8em;height:2px;background:linear-gradient(#fff,#fff) left/calc(100% - 5px) 2px no-repeat}
@@ -131,7 +132,7 @@ dialog::backdrop{background:rgba(7,26,61,.55)}
   .m-name,.m-cat{animation:slip .6s 1s var(--ease) backwards}
   .m-bio{animation:slip .6s 1.2s var(--ease) backwards}
   .m-btns{animation:slip .6s 1.6s var(--ease) backwards}
-  .m-posts>div{animation:pop .6s 1.9s var(--ease) backwards}.m-posts>div:nth-child(2){animation-delay:2s}.m-posts>div:nth-child(3){animation-delay:2.1s}
+  .m-posts>div{animation:pop .6s 1.9s var(--ease) backwards}.m-posts>div:nth-child(2){animation-delay:2s}.m-posts>div:nth-child(3){animation-delay:2.1s}.m-posts>div:nth-child(4){animation-delay:2.2s}
   .tag{animation:fade .5s .7s backwards}.m-logo .tag{animation-delay:1.05s}.m-bio .tag{animation-delay:1.4s}.m-btns .tag{animation-delay:1.8s}
 }
 @keyframes rise{from{transform:translateY(5em)}}
@@ -188,6 +189,7 @@ legend,.field{padding:0;font:700 1.0625rem/1.4 var(--disp);color:#fff}
 .kind{font-size:.95rem;line-height:1.35;color:var(--blue);font-weight:600}
 .prod h3{font-size:1.125rem}
 .prod .btn{margin-top:auto}
+.prod h3{margin-bottom:6px}
 .prod:not(.first) .p-txt>p:not(.kind){display:none}
 .prod:not(.first) .btn{width:100%;padding-inline:8px}
 .first{grid-column:1/-1}
@@ -322,7 +324,7 @@ legend,.field{padding:0;font:700 1.0625rem/1.4 var(--disp);color:#fff}
   .stage::before{width:900px;right:-260px;top:90px}
   .stage::after{width:520px;right:-40px;top:300px}
   .mock{--u:clamp(16px,1.35vw,19px);--tagw:170px;height:100%;min-height:36em;padding-right:max(9%,calc((100vw - 1200px)/2*.55))}
-  .phone{height:38em}
+  .phone{height:44em}
   .stage-note{left:28px;bottom:22px}
 }
 @media(min-width:640px) and (max-width:999px){
