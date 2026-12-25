@@ -327,5 +327,6 @@ legend,.field{padding:0;font:700 1.0625rem/1.4 var(--disp);color:#fff}
 @media(min-width:640px) and (max-width:999px){
   .mock{--tagw:190px;justify-content:center;padding-left:9em}
 }
+@media(max-width:479px){.row .btn{flex:1 1 100%}}
 @media(max-width:374px){.big{font-size:1.95rem}.btn{padding-inline:22px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}

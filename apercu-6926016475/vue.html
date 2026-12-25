@@ -1,8 +1,8 @@
 <!DOCTYPE html><html lang="fr"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Essai</title><style>body{margin:0;background:#888;display:flex;gap:20px;align-items:flex-start}iframe{border:0;background:#fff;flex:none}</style><body><script>
 /* essai interne : #largeurs;hauteur;ancre ou défilement;action */
 const [w="360,412",h="900",y="0",act=""]=decodeURIComponent(location.hash.slice(1)).split(";");
-for(const l of w.split(",")){const f=document.createElement("iframe");f.width=l;f.height=h==="tout"?900:h;f.src="index.html";document.body.append(f);
-f.onload=()=>{const d=f.contentDocument,W=f.contentWindow;d.documentElement.style.scrollBehavior="auto";
+for(const l of w.split(",")){const f=document.createElement("iframe");f.width=l;f.height=h==="tout"?900:h;f.setAttribute("aria-hidden","true");f.src="index.html";document.body.append(f);
+f.onload=()=>{const d=f.contentDocument,W=f.contentWindow;d.documentElement.style.cssText="scroll-behavior:auto;scrollbar-width:none";
 if(h==="tout"){d.querySelectorAll("img").forEach(i=>i.loading="eager");d.querySelectorAll(".fab").forEach(x=>x.style.display="none");setTimeout(()=>{f.height=d.documentElement.scrollHeight;document.title="pret "+f.height},1500)}
 else setTimeout(()=>{isNaN(y)?d.getElementById(y).scrollIntoView():W.scrollTo(0,+y);if(act)d.querySelector(act).click();document.title="debord "+(d.documentElement.scrollWidth-W.innerWidth)},400)}}
 </script></body></html>
