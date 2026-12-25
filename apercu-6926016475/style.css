@@ -280,7 +280,7 @@ legend,.field{padding:0;font:700 1.0625rem/1.4 var(--disp);color:#fff}
   .parts article:nth-last-child(2){border-bottom:1px solid var(--line)}
   .opts{grid-template-columns:1fr 1fr}
   .shop{gap:44px 28px}
-  .prod:not(.first) .p-txt>p:not(.kind){display:block;font-size:1.03rem;line-height:1.5}
+  .prod:not(.first) .p-txt>p:not(.kind){display:block;font-size:1.03rem;line-height:1.5;margin-bottom:12px}
   .prod h3{font-size:1.3rem}
   .prod:not(.first) .btn{width:auto;padding-inline:22px}
   .chat{padding:32px}
