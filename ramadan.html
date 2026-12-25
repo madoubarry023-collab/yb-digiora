@@ -1,5 +1,8 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
+<script>/* http -> https, en emportant les cases déjà cochées */
+if(location.protocol==="http:"&&/(^|\.)ybdigiora\.com$/.test(location.hostname)){var s0=null;try{s0=localStorage.getItem("planning-ramadan-2027")}catch(e){}location.replace("https://ybdigiora.com/ramadan.html"+(s0&&s0!=="{}"?"#cases="+encodeURIComponent(s0):location.hash))}
+else if(location.hash.indexOf("#cases=")===0){try{var K0="planning-ramadan-2027",n0=JSON.parse(decodeURIComponent(location.hash.slice(7))),o0=JSON.parse(localStorage.getItem(K0))||{};for(var k0 in n0)if(/^j\d{1,2}-[a-z]+$/.test(k0)&&n0[k0])o0[k0]=1;localStorage.setItem(K0,JSON.stringify(o0))}catch(e){}history.replaceState(null,"",location.pathname)}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0B1F3A">
