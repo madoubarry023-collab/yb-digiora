@@ -123,7 +123,7 @@ dialog::backdrop{background:rgba(7,26,61,.55)}
 .tag::after{content:"";flex:1;min-width:.8em;height:2px;background:linear-gradient(#fff,#fff) left/calc(100% - 5px) 2px no-repeat}
 .tag::before{content:"";order:3;flex:none;width:10px;height:10px;margin-left:calc(-.45em - 5px);border-radius:50%;background:#fff;box-shadow:0 0 0 3px var(--blue)}
 .m-cover .tag{--dot:30px}.m-bio .tag{--dot:9px}
-.stage-note{position:absolute;left:0;bottom:16px;z-index:2;color:#fff;font-size:.9rem;opacity:.9}
+.stage-note{position:absolute;left:0;line-height:1.3;bottom:16px;z-index:2;color:#fff;font-size:.9rem;opacity:.9}
 @media(prefers-reduced-motion:no-preference){
   .phone{animation:rise .9s var(--ease) backwards}
   .m-cover>svg{animation:pop .7s .35s var(--ease) backwards}

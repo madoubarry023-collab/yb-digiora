@@ -47,6 +47,6 @@ box.addEventListener("touchend",e=>{if(x0===null)return;const d=e.changedTouches
 const top_=$("#top"),fab=$("#fab"),busy=new Set();
 const tick=()=>{top_.classList.toggle("on",scrollY>8);fab.classList.toggle("off",scrollY<innerHeight*.7||busy.size>0)};
 addEventListener("scroll",tick,{passive:true});
-if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?busy.add(e.target):busy.delete(e.target));tick()});[send,$("#contact .row")].forEach(e=>io.observe(e))}
+if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?busy.add(e.target):busy.delete(e.target));tick()});[$("#devis"),$(".shop"),$("#contact .row")].forEach(e=>io.observe(e))}
 tick();
 }
