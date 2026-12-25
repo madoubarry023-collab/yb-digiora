@@ -150,7 +150,7 @@ dialog::backdrop{background:rgba(7,26,61,.55)}
 
 /* services */
 .parts{display:grid;margin-bottom:28px}
-.parts article{display:grid;grid-template-columns:52px 1fr;column-gap:18px;row-gap:6px;padding-block:26px;border-top:1px solid var(--line)}
+.parts article{display:grid;align-content:start;grid-template-columns:52px 1fr;column-gap:18px;row-gap:6px;padding-block:26px;border-top:1px solid var(--line)}
 .parts article:last-child{border-bottom:1px solid var(--line)}
 .parts article>.ic{grid-row:1/4;width:52px;height:52px;padding:13px;border-radius:50%;background:var(--blue);color:#fff}
 .parts h3{align-self:center}
@@ -320,10 +320,10 @@ legend,.field{padding:0;font:700 1.0625rem/1.4 var(--disp);color:#fff}
   .hero-txt{gap:28px}
   .hero .lead{font-size:1.22rem}
   .stage{border-radius:44px 0 0 0}
-  .stage-in{width:100%;height:100%;padding-top:64px}
+  .stage-in{width:100%;padding-top:64px}
   .stage::before{width:900px;right:-260px;top:90px}
   .stage::after{width:520px;right:-40px;top:300px}
-  .mock{--u:clamp(16px,1.35vw,19px);--tagw:170px;height:100%;min-height:36em;padding-right:max(9%,calc((100vw - 1200px)/2*.55))}
+  .mock{--u:clamp(16px,1.35vw,19px);--tagw:170px;height:36em;padding-right:max(9%,calc((100vw - 1200px)/2*.55))}
   .phone{height:44em}
   .stage-note{left:28px;bottom:22px}
 }
