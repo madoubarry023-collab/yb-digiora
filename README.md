@@ -11,7 +11,7 @@ Site statique (HTML/CSS/JS), hébergé sur GitHub Pages, adresse ybdigiora.com.
 ## Où modifier
 - Numéro WhatsApp : chercher `224615434488` dans `index.html` et `main.js`.
 - Produits de la boutique : section `boutique` de `index.html`, une carte `<article>` par produit.
-- Après un changement de `style.css` ou `main.js` : augmenter `?v=7` dans `index.html`, sinon les visiteurs gardent l'ancienne version.
+- Après un changement de `style.css` ou `main.js` : augmenter `?v=8` dans `index.html`, sinon les visiteurs gardent l'ancienne version.
 
 ## Revenir en arrière
 L'ancien site est gardé dans la branche `ancien-site-25-dec-2026`.

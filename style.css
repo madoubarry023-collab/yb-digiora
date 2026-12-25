@@ -11,7 +11,7 @@
   --ease:cubic-bezier(.2,.75,.2,1);
 }
 *,*::before,*::after{box-sizing:border-box}
-html{background:#fff;scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+html{background:#fff;scroll-behavior:smooth;scroll-padding-top:67px;-webkit-text-size-adjust:100%}
 html:has(dialog[open]){overflow:hidden}
 body{margin:0;background:#fff;color:var(--text);font:400 1.0625rem/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
 h1,h2,h3{margin:0;color:var(--ink);font-family:var(--disp);font-weight:800;letter-spacing:-.022em;line-height:1.08;text-wrap:balance}
@@ -309,6 +309,7 @@ legend,.field{padding:0;font:700 1.0625rem/1.4 var(--disp);color:#fff}
   .foot-b{grid-column:auto;align-items:flex-start;flex-direction:column}
 }
 @media(min-width:1000px){
+  html{scroll-padding-top:79px}
   .top-in{height:80px}
   .links{display:flex;gap:30px;margin-left:auto}
   .links a{display:inline-flex;align-items:center;min-height:44px;font:600 1.0625rem/1 var(--disp);color:var(--ink);transition:color .2s}
