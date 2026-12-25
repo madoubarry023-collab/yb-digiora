@@ -1,15 +1,17 @@
-# Site YB Digiora (v6)
+# Site YB Digiora (v7)
 
-Site statique (HTML/CSS/JS), hébergé sur GitHub Pages. Tous les fichiers sont au même niveau (à plat).
+Site statique (HTML/CSS/JS), hébergé sur GitHub Pages, adresse ybdigiora.com.
 
-## Mettre à jour
-1. Extraire le zip sur ton téléphone/PC.
-2. Dans le dépôt GitHub : Add file > Upload files > envoyer **tous les fichiers extraits** (pas le zip).
-3. Commit changes, attendre 1 à 2 minutes, tester dans un onglet privé.
+## Les fichiers
+- `index.html` : la page. `style.css` : les couleurs et la mise en page. `main.js` : le menu, le message de devis et les captures.
+- `img/` : les images de la page. `fonts/` : la police Red Hat (licence libre dans `fonts/LICENSE.txt`).
+- `ramadan.html` : le planning du guide Ramadan. Son adresse est imprimée dans le guide vendu, il ne faut pas la changer.
+- `CNAME`, `robots.txt`, `sitemap.xml` : le domaine et Google.
 
 ## Où modifier
-- Numéro WhatsApp : `WA` en haut de main.js (affichage du numéro : index.html). Appel : liens `tel:` dans index.html.
-- Lien Facebook : `FACEBOOK_URL` dans main.js.
-- Captures : liste `PROOFS` dans main.js (copier l'image à côté de index.html, ajouter une ligne).
+- Numéro WhatsApp : chercher `224615434488` dans `index.html` et `main.js`.
+- Produits de la boutique : section `boutique` de `index.html`, une carte `<article>` par produit.
+- Après un changement de `style.css` ou `main.js` : augmenter `?v=7` dans `index.html`, sinon les visiteurs gardent l'ancienne version.
 
-- Domaine personnalisé : mettre à jour robots.txt et sitemap.xml avec la nouvelle adresse.
+## Revenir en arrière
+L'ancien site est gardé dans la branche `ancien-site-25-dec-2026`.
