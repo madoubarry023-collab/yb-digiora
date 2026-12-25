@@ -1,7 +1,7 @@
-<!DOCTYPE html><html lang="fr"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Essai</title><style>body{margin:0;background:#888;display:flex;gap:12px;align-items:flex-start}iframe{border:0;background:#fff;flex:none}p{color:#888;margin:0;width:1px}</style><body><p>.</p><script>
+<!DOCTYPE html><html lang="fr"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Essai</title><style>body{margin:0;background:#888;display:flex;gap:0;align-items:flex-start}iframe{border:0;background:#fff;flex:none}p{color:#888;margin:0;width:1px}</style><body><p>.</p><script>
 /* essai interne : #largeur;hauteur;y1|y2|ancre;selecteur a cliquer. Affichage retarde. */
-const [w="360",h="900",ys="0",act="",z="1"]=decodeURIComponent(location.hash.slice(1)).split(";");
+const [w="360",h="900",ys="0",act="",z="1",nu=""]=decodeURIComponent(location.hash.slice(1)).split(";");
 setTimeout(()=>{const ac=act.split("/");ys.split("|").forEach((y,k)=>{const f=document.createElement("iframe");f.width=w;f.height=h;f.src="index.html?"+Date.now();f.style.zoom=z;document.body.append(f);
-f.onload=()=>{const d=f.contentDocument,W=f.contentWindow;d.documentElement.style.cssText="scroll-behavior:auto;scrollbar-width:none";d.querySelectorAll("img").forEach(i=>i.loading="eager");
+f.onload=()=>{const d=f.contentDocument,W=f.contentWindow;d.documentElement.style.cssText="scroll-behavior:auto;scrollbar-width:none";if(nu){const s=d.createElement("style");s.textContent=".top{position:static!important;box-shadow:none!important}.fab{display:none!important}.faq .head{position:static!important}";d.head.append(s)}d.querySelectorAll("img").forEach(i=>i.loading="eager");
 setTimeout(()=>{isNaN(y)?d.getElementById(y).scrollIntoView():W.scrollTo(0,+y);for(const a of (ac[k]??ac[0]).split("&"))if(a)d.querySelector(a).click();document.title="debord "+(d.documentElement.scrollWidth-W.innerWidth)+" haut "+d.documentElement.scrollHeight},600)}})},2500)
 </script></body></html>
