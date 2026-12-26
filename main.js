@@ -36,7 +36,7 @@ $("#prev").addEventListener("click",()=>step(-1));$("#next").addEventListener("c
 const box=$("#box"),bi=$("#box-img"),bt=$("#box-txt"),shots=$$("[data-shot]");let n=0;
 function view(i){n=(i+shots.length)%shots.length;const b=shots[n],im=b.querySelector("img"),c=b.parentNode.querySelector("figcaption");
   bi.src=im.currentSrc||im.src;bi.alt=im.alt;bi.width=im.naturalWidth||500;bi.height=im.naturalHeight||900;bt.textContent=c.querySelector("b").textContent+". "+c.lastChild.textContent;
-  const big=new Image();big.onload=()=>{if(shots[n]===b){bi.src=big.src;bi.width=big.naturalWidth;bi.height=big.naturalHeight}};big.src="img/"+b.dataset.shot+".webp?r=2"}
+  const big=new Image();big.onload=()=>{if(shots[n]===b){bi.src=big.src;bi.width=big.naturalWidth;bi.height=big.naturalHeight}};big.src="img/"+b.dataset.shot+".webp?r=3"}
 shots.forEach((b,i)=>b.addEventListener("click",()=>{view(i);show(box)}));
 $("#box-p").addEventListener("click",()=>view(n-1));$("#box-n").addEventListener("click",()=>view(n+1));
 box.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")view(n-1);if(e.key==="ArrowRight")view(n+1)});
