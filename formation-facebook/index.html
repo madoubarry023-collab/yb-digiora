@@ -314,6 +314,7 @@ footer a{color:#fff;display:inline-block;padding:4px 0;font-weight:700}
 <footer><div class="in">
   <p>YB Digiora, Conakry. WhatsApp : <a class="nb" href="https://wa.me/224615434488">+224 615 43 44 88</a><br><a href="https://ybdigiora.com/">ybdigiora.com</a></p>
   <p>Les personnes en photo illustrent la page, elles n’ont pas de lien avec la formation. Cette page n’est pas un site de Facebook.</p>
+  <p>Un outil de Facebook compte les visites de cette page et mesure nos publicités, avec des cookies. Vos réponses aux questions ne lui sont pas envoyées.</p>
 </div></footer>
 
 <div class="barre" id="barre"><div class="in"><p><span id="b-t">Déjà décidé&nbsp;?</span><b>54&nbsp;000&nbsp;GNF</b></p><a id="b-a" href="#formation">Voir la formation</a></div></div>
@@ -412,6 +413,28 @@ if("IntersectionObserver" in window){
 }
 barre();
 })();
+</script>
+<script>
+/* Visites comptées dans le pixel Meta de la boutique : une seule par ouverture, après l'affichage de la page.
+   Ni les clics, ni les réponses, ni aucun achat ne partent d'ici : la boutique s'en charge. */
+(function(w,d){
+if(location.hostname!=="ybdigiora.com")return;
+var id="1017824490874726",c=navigator.connection||{};
+w.addEventListener("load",function(){setTimeout(function(){
+  /* réseau faible ou économie de données : une petite image suffit */
+  if(c.saveData||/2g/.test(c.effectiveType||"")){new Image().src="https://www.facebook.com/tr?id="+id+"&ev=PageView&noscript=1&dl="+encodeURIComponent(location.href);return}
+  if(w.fbq)return;
+  var n=w.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  w._fbq=n;n.push=n;n.loaded=true;n.version="2.0";n.queue=[];
+  n.disablePushState=true; /* les étapes du sondage ne comptent pas comme des visites */
+  var s=d.createElement("script");s.async=true;s.src="https://connect.facebook.net/en_US/fbevents.js";d.head.appendChild(s);
+  w.fbq("set","autoConfig",false,id);w.fbq("init",id);w.fbq("track","PageView");
+},0)});
+})(window,document);
+</script>
+<script>
+/* contrôle temporaire du pixel, visible seulement avec #verif ; retiré après vérification */
+if(location.hash==="#verif")addEventListener("load",function(){var z=document.createElement("div");z.setAttribute("role","log");z.style.cssText="position:fixed;left:0;top:0;right:0;z-index:99;background:#fff;color:#000;font:12px/1.4 monospace;padding:8px;word-break:break-all";document.body.appendChild(z);setInterval(function(){z.textContent="";performance.getEntriesByType("resource").filter(function(r){return /facebook/.test(r.name)}).forEach(function(r){var u=new URL(r.name),p=document.createElement("p");p.textContent=u.host+u.pathname+" id="+u.searchParams.get("id")+" ev="+u.searchParams.get("ev")+" dl="+u.searchParams.get("dl")+" cd="+[].concat.apply([],Array.from(u.searchParams.keys()).filter(function(k){return /^cd/.test(k)})).join(",")+" | "+r.initiatorType+" "+Math.round(r.startTime)+"ms "+Math.round(r.duration)+"ms "+(r.transferSize||0)+"o";z.appendChild(p)});var q=document.createElement("p");q.textContent="load "+Math.round(performance.timing.loadEventEnd-performance.timing.navigationStart)+"ms ; fbq "+(window.fbq?(fbq.version+" chargé="+!!fbq.callMethod):"non")+" ; cookies "+document.cookie.split("; ").map(function(c){return c.split("=")[0]}).join(",");z.appendChild(q)},1000)});
 </script>
 </body>
 </html>
