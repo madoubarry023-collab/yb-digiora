@@ -315,7 +315,7 @@ footer a{color:#fff;display:inline-block;padding:4px 0;font-weight:700}
 
 <footer><div class="in">
   <p>YB Digiora, Conakry<br><a href="https://ybdigiora.com/">ybdigiora.com</a></p>
-  <p>Vos réponses aux questions restent dans votre téléphone. Elles partent seulement si vous nous écrivez sur WhatsApp.</p>
+  <p>Un outil de Facebook compte les visites de cette page et mesure nos publicités, avec des cookies. Vos réponses aux questions ne lui sont pas envoyées : elles restent dans votre téléphone, sauf si vous nous écrivez sur WhatsApp.</p>
   <p>Les personnes en photo illustrent la page. Elles n’ont pas de lien avec le kit. Les noms et les entreprises des exemples sont inventés.</p>
 </div></footer>
 <div class="barre non" id="barre"><div class="in"><p><span id="b-t">Le kit complet</span><b>99&nbsp;000&nbsp;GNF</b></p><a id="b-a" href="#kit">Voir le kit</a></div></div>
@@ -412,6 +412,24 @@ if("IntersectionObserver" in window){
 }
 barre();
 })();
+</script>
+<script>
+/* Visites comptées dans le pixel Meta de la boutique : une seule par ouverture, après l'affichage de la page.
+   Ni les clics, ni les réponses, ni aucun achat ne partent d'ici : la boutique s'en charge. */
+(function(w,d){
+if(location.hostname!=="ybdigiora.com")return;
+var id="1017824490874726",c=navigator.connection||{};
+w.addEventListener("load",function(){setTimeout(function(){
+  /* réseau faible ou économie de données : une petite image compte la visite, sans charger les 320 Ko de l'outil */
+  if(c.saveData||/[23]g/.test(c.effectiveType||"")){new Image().src="https://www.facebook.com/tr?id="+id+"&ev=PageView&noscript=1&dl="+encodeURIComponent(location.href);return}
+  if(w.fbq)return;
+  var n=w.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  w._fbq=n;n.push=n;n.loaded=true;n.version="2.0";n.queue=[];
+  n.disablePushState=true; /* les étapes du sondage ne comptent pas comme des visites */
+  var s=d.createElement("script");s.async=true;s.src="https://connect.facebook.net/en_US/fbevents.js";d.head.appendChild(s);
+  w.fbq("set","autoConfig",false,id);w.fbq("init",id);w.fbq("track","PageView");
+},0)});
+})(window,document);
 </script>
 </body>
 </html>
