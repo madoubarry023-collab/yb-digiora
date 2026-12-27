@@ -346,7 +346,7 @@ dialog::backdrop{background:rgba(11,18,32,.55)}
   .p-btns span{height:36px;font-size:13px;border-radius:10px}
   .p-posts{grid-template-columns:1fr 1fr 1fr 1.765fr;gap:10px;padding:20px 24px 24px}
   .p-wide{display:block}
-  .cap{font-size:13px}
+  .cap{font-size:13px;text-align:right}
   .float{position:absolute;display:flex;align-items:center;gap:11px;padding:10px 16px 10px 10px;border:1px solid var(--line);border-radius:15px;background:#fff;color:var(--text);font-size:12.5px;line-height:1.4;box-shadow:0 20px 40px -18px rgba(11,19,36,.35)}
   .float b{display:block;font-size:13.5px}
   .float .sq{width:36px;height:36px;border-radius:10px}
@@ -402,5 +402,7 @@ dialog::backdrop{background:rgba(11,18,32,.55)}
   .copy{grid-column:1/5}
   .foot{padding-top:56px}
 }
+@media(min-width:640px) and (max-width:999px){.show{max-width:520px;margin-left:auto;margin-right:auto}}
+@media(min-width:1000px) and (max-width:1219px){.p-btns{width:124px;grid-template-columns:minmax(0,1fr)}.p-btns span+span{display:none}}
 @media(max-width:345px){.row,.last .row,.opts{grid-template-columns:minmax(0,1fr)}h1{font-size:26px}h2{font-size:21px}.big{font-size:21px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
