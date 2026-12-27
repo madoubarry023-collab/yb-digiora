@@ -28,7 +28,7 @@ function write(){
 }
 form.addEventListener("input",write);form.addEventListener("change",write);
 form.addEventListener("submit",e=>{e.preventDefault();send.focus()});
-write();
+write();addEventListener("pageshow",write);
 
 /* captures : flèches et agrandissement */
 const strip=$("#shots"),step=d=>strip.scrollBy({left:d*Math.max(280,strip.clientWidth*.7),behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});
