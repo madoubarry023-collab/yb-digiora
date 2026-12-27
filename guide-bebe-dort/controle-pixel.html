@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Contrôle</title></head><body>
+<ol id="l"></ol><iframe id="f" title="page" src="./" width="480" height="500"></iframe>
+<script>
+setInterval(function(){var w=document.getElementById("f").contentWindow,l=document.getElementById("l");l.textContent="";
+w.performance.getEntriesByType("resource").filter(function(r){return /facebook/.test(r.name)}).forEach(function(r){var u=new URL(r.name),q=u.searchParams,li=document.createElement("li");
+li.textContent=u.host+u.pathname+" id="+q.get("id")+" ev="+q.get("ev")+" dl="+q.get("dl")+" cd="+Array.from(q.keys()).filter(function(k){return /^cd/.test(k)}).join(",")+" "+r.initiatorType+" "+Math.round(r.duration)+"ms";l.appendChild(li)});
+var p=document.createElement("li");p.textContent="fbq="+typeof w.fbq+" reseau="+((w.navigator.connection||{}).effectiveType)+" cookie_fbp="+/_fbp=/.test(document.cookie);l.appendChild(p)},1000);
+</script></body></html>
