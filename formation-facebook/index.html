@@ -421,8 +421,8 @@ barre();
 if(location.hostname!=="ybdigiora.com")return;
 var id="1017824490874726",c=navigator.connection||{};
 w.addEventListener("load",function(){setTimeout(function(){
-  /* réseau faible ou économie de données : une petite image suffit */
-  if(c.saveData||/2g/.test(c.effectiveType||"")){new Image().src="https://www.facebook.com/tr?id="+id+"&ev=PageView&noscript=1&dl="+encodeURIComponent(location.href);return}
+  /* réseau faible ou économie de données : une petite image compte la visite, sans charger les 320 Ko de l'outil */
+  if(c.saveData||/[23]g/.test(c.effectiveType||"")){new Image().src="https://www.facebook.com/tr?id="+id+"&ev=PageView&noscript=1&dl="+encodeURIComponent(location.href);return}
   if(w.fbq)return;
   var n=w.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
   w._fbq=n;n.push=n;n.loaded=true;n.version="2.0";n.queue=[];
@@ -431,10 +431,6 @@ w.addEventListener("load",function(){setTimeout(function(){
   w.fbq("set","autoConfig",false,id);w.fbq("init",id);w.fbq("track","PageView");
 },0)});
 })(window,document);
-</script>
-<script>
-/* contrôle temporaire du pixel, visible seulement avec #verif ; retiré après vérification */
-if(location.hash==="#verif")addEventListener("load",function(){var z=document.createElement("div");z.setAttribute("role","log");z.style.cssText="position:fixed;left:0;top:0;right:0;z-index:99;background:#fff;color:#000;font:12px/1.4 monospace;padding:8px;word-break:break-all";document.body.appendChild(z);setInterval(function(){z.textContent="";performance.getEntriesByType("resource").filter(function(r){return /facebook/.test(r.name)}).forEach(function(r){var u=new URL(r.name),p=document.createElement("p");p.textContent=u.host+u.pathname+" id="+u.searchParams.get("id")+" ev="+u.searchParams.get("ev")+" dl="+u.searchParams.get("dl")+" cd="+[].concat.apply([],Array.from(u.searchParams.keys()).filter(function(k){return /^cd/.test(k)})).join(",")+" | "+r.initiatorType+" "+Math.round(r.startTime)+"ms "+Math.round(r.duration)+"ms "+(r.transferSize||0)+"o";z.appendChild(p)});var q=document.createElement("p");q.textContent="load "+Math.round(performance.timing.loadEventEnd-performance.timing.navigationStart)+"ms ; fbq "+(window.fbq?(fbq.version+" chargé="+!!fbq.callMethod):"non")+" ; cookies "+document.cookie.split("; ").map(function(c){return c.split("=")[0]}).join(",");z.appendChild(q)},1000)});
 </script>
 </body>
 </html>
