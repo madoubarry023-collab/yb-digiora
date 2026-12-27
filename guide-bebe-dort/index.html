@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ybdigiora.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Des nuits plus calmes avec bébé : le guide des parents épuisés (0 à 2 ans)</title>
+<meta name="description" content="Bébé se réveille toutes les heures ? Un guide PDF de 48 pages pour les parents d'un bébé de 0 à 2 ans : rituel du soir, coupures de courant, plan de 14 nuits.">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#F4B03C">
+<link rel="icon" href="../favicon.png">
+<link rel="canonical" href="https://ybdigiora.com/guide-bebe-dort/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bébé se réveille toutes les heures ?">
+<meta property="og:description" content="Des nuits plus calmes avec bébé, le guide des parents épuisés. De 0 à 2 ans.">
+<meta property="og:url" content="https://ybdigiora.com/guide-bebe-dort/">
+<meta property="og:image" content="https://ybdigiora.com/guide-bebe-dort/img/partage.jpg">
+<link rel="preload" href="fonts/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/maman.webp" as="image">
+<style>
+@font-face{font-family:Gloock;src:url(fonts/gloock-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Pop;src:url(fonts/poppins-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Pop;src:url(fonts/poppins-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Pop;src:url(fonts/poppins-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:only light;--u:calc(min(100vw,480px)/390);--h:var(--u);--brun:#2B1508;--jaune:#F4B03C;--creme:#FFF6E4;--texte:#54382A;--trait:#E8D2AC;--sable:#E9D3B4;--ocre:#A85B00}
+/* la une tient dans un seul écran, même sur un petit téléphone : photo et titre rétrécissent, le bouton reste visible */
+@supports (height:100svh){:root{--h:max(.56px,min(var(--u),calc((100svh - 226px)/622)))}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--creme);color:var(--texte);font:400 16.5px/1.5 Pop,system-ui,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--ocre)}
+b{color:var(--brun);font-weight:600}
+.nb{white-space:nowrap}
+.in{max-width:480px;margin:0 auto;padding:0 calc(var(--u)*22)}
+section{padding:54px 0}
+h1,h2,.gl{font-family:Gloock,Georgia,serif;font-weight:400;color:var(--brun)}
+h2{font-size:calc(var(--u)*37);line-height:1.05}
+h2+p{margin-top:14px}
+p+p{margin-top:12px}
+.btn{display:block;background:var(--jaune);color:var(--brun);text-decoration:none;text-align:center;font:700 calc(var(--u)*18.5)/1.2 Pop,system-ui,sans-serif;padding:17px 10px;border-radius:7px}
+.btn.fonce{background:var(--brun);color:#fff}
+.btn:active{transform:translateY(1px)}
+a:focus-visible,input:focus-visible{outline:3px solid var(--ocre);outline-offset:3px}
+
+/* la une */
+.une{background:var(--jaune);overflow:hidden}
+.une .cadre{position:relative;max-width:480px;margin:0 auto;height:max(calc(var(--h)*626),372px)}
+.marque{position:absolute;left:calc(var(--u)*22);top:16px;display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:var(--brun);white-space:nowrap}
+.marque img{width:34px;height:34px;border-radius:50%}
+h1{position:absolute;left:calc(var(--u)*20);top:max(calc(var(--h)*66),56px);font-size:calc(var(--h)*62);line-height:.98;letter-spacing:-.02em;white-space:nowrap}
+.une .maman{position:absolute;left:50%;top:max(calc(var(--h)*258),calc(56px + var(--h)*192));width:calc(var(--h)*376);height:auto;max-width:none;margin-left:calc(var(--h)*-186)}
+.prise{background:var(--brun);color:var(--sable);padding:15px 0 16px}
+.prise .gl{color:var(--creme);font-size:calc(var(--u)*21.5);line-height:1.15}
+.prise .quoi{margin-top:6px;font-size:15px;line-height:1.35}
+.prise .btn{margin-top:11px;padding:16px 10px}
+.payer{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:13.5px;line-height:1.28}
+.payer img{height:34px;width:34px;border-radius:7px;flex:none}
+.payer img.c{height:26px;width:37px;border-radius:5px}
+.payer span{margin-left:4px}
+
+/* les mots des parents */
+.mots ul{list-style:none;margin-top:20px}
+.mots li{font:400 calc(var(--u)*24)/1.2 Gloock,Georgia,serif;color:var(--brun);padding:18px 0;border-top:1.5px solid var(--trait)}
+.mots .suite{border-top:1.5px solid var(--trait);padding-top:18px}
+
+/* feuilleter */
+.feuil{background:var(--jaune);padding-bottom:46px}
+.feuil h2+p{color:var(--brun)}
+.pages{display:flex;gap:14px;max-width:480px;margin:24px auto 0;padding:0 calc(var(--u)*22) 6px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:calc(var(--u)*22);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.pages::-webkit-scrollbar{display:none}
+.pages figure{flex:none;width:calc(var(--u)*296);scroll-snap-align:start}
+.pages img{width:100%;height:auto;border-radius:8px;box-shadow:0 5px 14px rgba(43,21,8,.18)}
+.pages figcaption{margin-top:14px;font-size:15.5px;line-height:1.42;color:#3F2413}
+.pages .gl{display:block;font-size:22px;line-height:1.15;margin-bottom:4px}
+
+/* sommaire */
+.som ol{list-style:none;margin-top:22px}
+.som li{display:flex;gap:16px;align-items:flex-start;padding:14px 0;border-top:1.5px solid var(--trait);font-size:16.5px;line-height:1.38;color:var(--brun)}
+.som .n{flex:none;width:calc(var(--u)*52);font:400 calc(var(--u)*35)/1 Gloock,Georgia,serif;color:#C97A12}
+.som .n+span{padding-top:5px}
+.som .plus{border-top:1.5px solid var(--trait);padding-top:16px}
+
+/* la question */
+.vrai{background:var(--brun);color:var(--sable);padding:0 0 52px}
+.vrai .photo{position:relative;max-width:480px;margin:0 auto}
+.vrai .photo img{width:100%}
+.vrai .photo::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:46%;background:linear-gradient(to bottom,rgba(43,21,8,0),#2B1508 96%)}
+.vrai h2{color:var(--creme);margin-top:-8px;position:relative}
+.vrai .rep{color:var(--jaune);font-size:calc(var(--u)*24);line-height:1.2;margin-top:14px}
+.vrai p{font-size:16.5px}
+.video{position:relative;display:block;margin-top:28px;border-radius:10px;overflow:hidden;text-decoration:none;color:var(--creme);background:#43250F}
+.video img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.video span{display:flex;align-items:center;gap:12px;padding:13px 16px;font-weight:600;font-size:16px;line-height:1.3}
+.video svg{width:34px;height:34px;flex:none}
+.video iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+
+/* prix */
+.prix .grand{font-size:calc(var(--u)*53);line-height:1;margin-top:20px;white-space:nowrap}
+.prix .fois{margin-top:6px}
+.prix ul{list-style:none;margin:20px 0 24px}
+.prix li{position:relative;padding:7px 0 7px 34px;color:var(--brun);line-height:1.4}
+.prix li svg{position:absolute;left:0;top:8px;width:22px;height:22px}
+.pas{padding-top:0}
+.pas h3,.quest h3{font:600 17.5px/1.32 Pop,system-ui,sans-serif;color:var(--brun)}
+.pas>div>h2{font-size:calc(var(--u)*29)}
+.pas ol{list-style:none;counter-reset:n;margin-top:20px}
+.pas li{counter-increment:n;position:relative;padding:0 0 18px 50px}
+.pas li::before{content:counter(n);position:absolute;left:0;top:-5px;width:36px;font:400 35px/1 Gloock,Georgia,serif;color:#C97A12}
+.pas li b{display:block;font-size:17px}
+.wa{display:flex;align-items:center;justify-content:center;gap:10px;border:2px solid var(--brun);border-radius:7px;padding:14px 14px;text-decoration:none;font-weight:600;font-size:16px;line-height:1.3;color:var(--brun)}
+.wa svg{width:24px;height:24px;flex:none}
+
+/* questions */
+.quest{background:#fff}
+.q{margin-top:10px}
+.q div{padding:18px 0;border-bottom:1.5px solid var(--trait)}
+.q div:last-child{border:0;padding-bottom:0}
+.q p{margin-top:6px;font-size:16px}
+.quest .wa{margin-top:28px}
+
+/* guide gratuit */
+.offert{background:var(--creme);padding:0 0 46px}
+.offert .haut{background:var(--brun);color:var(--sable);padding:48px 0 0}
+.offert .haut h2{color:var(--creme)}
+.duo{display:flex;gap:20px;align-items:flex-start;margin-top:26px;margin-bottom:-56px;position:relative}
+.duo img{width:calc(var(--u)*152);height:auto;border-radius:6px;box-shadow:0 6px 14px rgba(43,21,8,.28);flex:none}
+.duo div{padding-top:14px}
+.duo .gl{color:var(--jaune);font-size:calc(var(--u)*27);line-height:1.05}
+.duo .gl+p{margin-top:12px;color:var(--creme)}
+.offert .bas{padding-top:78px}
+.offert ul{list-style:none}
+.offert li{padding:10px 0;border-bottom:1.5px solid var(--trait)}
+.offert li:last-child{border:0}
+.oui{display:flex;gap:13px;align-items:flex-start;margin:14px 0 20px;color:var(--brun);font-size:15.5px;line-height:1.38;cursor:pointer}
+.case{appearance:none;-webkit-appearance:none;flex:none;width:27px;height:27px;margin:0;border:2px solid var(--brun);border-radius:6px;background:#fff}
+.case:checked{background-color:var(--brun);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4.500 10.500 8.200 14.400 15.600 6' style='fill:none;stroke:%23fff;stroke-width:2.800;stroke-linecap:round;stroke-linejoin:round'/%3E%3C/svg%3E")}
+.offert .btn{display:flex;align-items:center;justify-content:center;gap:10px;font-size:calc(var(--u)*17.5)}
+.offert .btn svg{width:24px;height:24px;flex:none}
+.petit{font-size:14px;line-height:1.45;margin-top:14px;color:#6B4A36}
+footer{background:var(--brun);color:var(--sable);font-size:14px;line-height:1.5;padding:26px 0 40px}
+footer p+p{margin-top:10px}
+footer a{color:var(--jaune);display:inline-block;padding:4px 0;font-weight:600}
+
+/* bouton qui suit */
+.suivre{position:fixed;left:0;right:0;bottom:0;background:var(--brun);padding:10px 0 calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);visibility:hidden;transition:transform .25s ease,visibility .25s;z-index:5}
+.suivre.vu{transform:none;visibility:visible}
+.suivre .btn{padding:14px 10px;font-size:calc(var(--u)*17.5)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.suivre{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="une"><div class="cadre">
+    <p class="marque"><img src="../img/logo-96.webp" alt="" width="34" height="34">YB Digiora</p>
+    <h1>Des nuits<br>plus calmes<br>avec bébé</h1>
+    <img class="maman" src="img/maman.webp" alt="Une maman serre son bébé contre elle" width="800" height="902">
+  </div></div>
+  <div class="prise"><div class="in">
+    <p class="gl">«&nbsp;Il se réveille toutes les heures, <span class="nb">et là je suis à bout.&nbsp;»</span></p>
+    <p class="quoi">Guide PDF de 48 pages, de 0 à 2 ans</p>
+    <a class="btn achat" href="https://boutique.ybdigiora.com/mon-bebe-dort/checkout">Recevoir le guide, 35&nbsp;000&nbsp;GNF</a>
+    <p class="payer"><img src="../img/paiement-om.webp" alt="Orange Money"><img src="../img/paiement-mtn.webp" alt="MTN"><img class="c" src="../img/paiement-visa.webp" alt="Visa"><img class="c" src="../img/paiement-mastercard.webp" alt="Mastercard"><span>Tout de suite sur votre&nbsp;téléphone</span></p>
+  </div></div>
+</header>
+
+<main>
+<section class="mots"><div class="in">
+  <h2>Vous aussi, vous vous dites ça&nbsp;?</h2>
+  <ul>
+    <li>«&nbsp;Il s’endort, mais il se réveille toutes les heures.&nbsp;»</li>
+    <li>«&nbsp;Même quand il dort, moi je reste éveillée.&nbsp;»</li>
+    <li>«&nbsp;Je me demande si je fais quelque chose qui ne va pas.&nbsp;»</li>
+    <li>«&nbsp;On me dit que c’est normal… mais personne ne me dit quoi faire.&nbsp;»</li>
+  </ul>
+  <div class="suite">
+    <p>Beaucoup de mamans écrivent ces mots en pleine nuit, le téléphone à la main.</p>
+    <p>Et chez nous, il y a en plus la chaleur, le courant qui coupe, et chacun dans la famille qui donne son conseil.</p>
+    <p><b>Le plus souvent, vous ne faites rien de mal.</b> La plupart des bébés se réveillent la nuit pendant les premiers mois. Le guide vous aide à trouver ce qui réveille le vôtre, et à corriger ce qui peut l’être.</p>
+  </div>
+</div></section>
+
+<section class="feuil">
+  <div class="in">
+    <h2>Feuilletez-le<br>avant de payer</h2>
+    <p>Voici 4 vraies pages du guide. Faites glisser.</p>
+  </div>
+  <div class="pages" tabindex="0" role="group" aria-label="Quatre pages du guide">
+    <figure><img src="img/page-22.webp" alt="Page 22 du guide : le rituel du soir, et la différence entre le jour et la nuit" width="620" height="1103" loading="lazy" decoding="async"><figcaption><span class="gl">Le rituel du soir</span>Les mêmes gestes, dans le même ordre. 20 à 30 minutes, pas plus.</figcaption></figure>
+    <figure><img src="img/page-35.webp" alt="Page 35 du guide : cinq conseils à refuser poliment et quoi répondre" width="620" height="1103" loading="lazy" decoding="async"><figcaption><span class="gl">«&nbsp;Donne-lui une tisane.&nbsp;»</span>Quoi répondre à la famille, sans fâcher personne.</figcaption></figure>
+    <figure><img src="img/page-20.webp" alt="Page 20 du guide : les moustiques et les coupures de courant" width="620" height="1103" loading="lazy" decoding="async"><figcaption><span class="gl">Le courant coupe</span>Ce que vous préparez avant la nuit, à cocher.</figcaption></figure>
+    <figure><img src="img/page-43.webp" alt="Page 43 du guide : le plan de 14 nuits" width="620" height="1103" loading="lazy" decoding="async"><figcaption><span class="gl">Votre plan de 14 nuits</span>Deux habitudes à la fois, pas plus.</figcaption></figure>
+  </div>
+</section>
+
+<section class="som"><div class="in">
+  <h2>Au sommaire</h2>
+  <ol>
+    <li><span class="n">9</span><span>Combien d’heures il dort à son âge, et ce qui est normal</span></li>
+    <li><span class="n">12</span><span>Les 9 raisons qui réveillent un bébé, et quoi faire pour chacune</span></li>
+    <li><span class="n">15</span><span>Dormir près de lui de la façon la plus sûre, et les 6&nbsp;cas où il vaut mieux le coucher à côté de vous</span></li>
+    <li><span class="n">21</span><span>Le danger invisible du groupe électrogène</span></li>
+    <li><span class="n">26</span><span>L’aider à se rendormir, sans le laisser pleurer seul</span></li>
+    <li><span class="n">29</span><span>Quoi faire le soir où vous n’en pouvez plus</span></li>
+    <li><span class="n">32</span><span>L’erreur de sieste qui retarde le coucher</span></li>
+    <li><span class="n">40</span><span>Les signes qui demandent d’aller voir un soignant</span></li>
+  </ol>
+  <p class="plus">Et 8 courtes vidéos de professionnels de santé, à ouvrir depuis le guide quand vous avez internet.</p>
+</div></section>
+
+<section class="vrai">
+  <div class="photo"><img src="img/joue-contre-joue.webp" alt="Une maman allongée, joue contre joue avec son bébé qui dort" width="900" height="685" loading="lazy" decoding="async"></div>
+  <div class="in">
+    <h2>«&nbsp;Et là, il va dormir toute la nuit&nbsp;?&nbsp;»</h2>
+    <p class="gl rep">Ça, personne ne peut vous le promettre. Mais ce soir, vous saurez quoi faire.</p>
+    <p>Chaque bébé avance à son rythme. Le guide vous donne des gestes doux à essayer, sans tisane ni médicament.</p>
+    <a class="video" data-yt="pTRXr29LvZg" href="https://www.youtube.com/watch?v=pTRXr29LvZg"><img src="img/video.webp" alt="Dessin animé : une maman fatiguée et un bébé qui pleure" width="800" height="450" loading="lazy" decoding="async"><span><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#F4B03C"/><path d="M13.500 10.500v13l11-6.500z" fill="#2B1508"/></svg>Voir le guide en vidéo (1&nbsp;minute)</span></a>
+  </div>
+</section>
+
+<section class="prix" id="prix"><div class="in">
+  <h2>Le guide complet</h2>
+  <p class="gl grand">35&nbsp;000&nbsp;GNF</p>
+  <p class="fois">à payer une seule fois</p>
+  <ul>
+    <li><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.500l5.500 5.500L19.500 5" fill="none" stroke="#C97A12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>48 pages illustrées, en 12 parties courtes</li>
+    <li><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.500l5.500 5.500L19.500 5" fill="none" stroke="#C97A12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Le plan de 14 nuits et le carnet de sommeil</li>
+    <li><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.500l5.500 5.500L19.500 5" fill="none" stroke="#C97A12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>8 vidéos de professionnels de santé</li>
+    <li><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.500l5.500 5.500L19.500 5" fill="none" stroke="#C97A12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Un fichier léger (1,4&nbsp;Mo), à lire sans connexion</li>
+  </ul>
+  <a class="btn fonce achat" href="https://boutique.ybdigiora.com/mon-bebe-dort/checkout">Recevoir le guide</a>
+  <p class="payer"><img src="../img/paiement-om.webp" alt="Orange Money"><img src="../img/paiement-mtn.webp" alt="MTN"><img class="c" src="../img/paiement-visa.webp" alt="Visa"><img class="c" src="../img/paiement-mastercard.webp" alt="Mastercard"><span>Tout de suite sur votre&nbsp;téléphone</span></p>
+</div></section>
+
+<section class="pas"><div class="in">
+  <h2>Comment payer</h2>
+  <ol>
+    <li><b>Touchez «&nbsp;Recevoir le guide&nbsp;»</b>Écrivez votre prénom, votre nom, votre <span class="nb">e-mail</span> et votre numéro.</li>
+    <li><b>Choisissez votre moyen de paiement</b>Orange Money, MTN ou votre carte bancaire.</li>
+    <li><b>Confirmez sur votre téléphone</b>Tapez votre code secret. Avec Orange Money, si rien ne s’affiche, composez *146#.</li>
+    <li><b>Téléchargez le guide</b>Il est prêt dès que votre paiement est confirmé.</li>
+  </ol>
+  <a class="wa" href="https://wa.me/224615434488?text=Bonjour%2C%20je%20n%27arrive%20pas%20%C3%A0%20payer%20le%20guide%20du%20sommeil%20de%20b%C3%A9b%C3%A9."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#2B1508" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.3-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3A2.900 2.900 0 0 0 6.900 10a5.100 5.100 0 0 0 1.100 2.700 11.500 11.500 0 0 0 4.400 3.900c1.600.7 2.300.8 3.100.6a2.600 2.600 0 0 0 1.700-1.200 2.100 2.100 0 0 0 .2-1.200c-.1-.1-.3-.2-.6-.3z"/></svg><span>Ça bloque, ou vous n’avez pas d’<span class="nb">e-mail</span>&nbsp;? Écrivez-nous</span></a>
+</div></section>
+
+<section class="quest"><div class="in">
+  <h2>Avant d’acheter</h2>
+  <div class="q">
+    <div><h3>On me dit de le laisser pleurer. C’est obligé&nbsp;?</h3><p>Non, jamais seul. Le guide montre des gestes doux et un petit rituel du soir qui l’aident à se calmer.</p></div>
+    <div><h3>Je dors avec mon bébé. C’est pour moi aussi&nbsp;?</h3><p>Oui. Une partie entière explique comment dormir près de lui de la façon la plus sûre.</p></div>
+    <div><h3>Mon bébé a de la fièvre la nuit. Que faire&nbsp;?</h3><p>Allez au centre de santé le jour même&nbsp;: chez nous, une fièvre peut être un paludisme. N’attendez pas le guide.</p></div>
+    <div><h3>D’où viennent ces conseils&nbsp;?</h3><p>Des repères de l’OMS et d’autres organismes de santé, cités à la fin du guide. YB Digiora les a réunis et adaptés à nos maisons. Le guide ne remplace pas un soignant.</p></div>
+    <div><h3>Comment je le reçois&nbsp;?</h3><p>Sur votre téléphone, en PDF, juste après le paiement. Vous le retrouvez ensuite à «&nbsp;Mes achats&nbsp;», dans le menu de la boutique, avec votre <span class="nb">e-mail</span>.</p></div>
+  </div>
+  <a class="wa" href="https://wa.me/224615434488?text=Bonjour%20Mamadou%2C%20j%27ai%20une%20question%20sur%20le%20guide%20du%20sommeil%20de%20b%C3%A9b%C3%A9."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#2B1508" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.3-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3A2.900 2.900 0 0 0 6.900 10a5.100 5.100 0 0 0 1.100 2.700 11.500 11.500 0 0 0 4.400 3.900c1.600.7 2.300.8 3.100.6a2.600 2.600 0 0 0 1.700-1.200 2.100 2.100 0 0 0 .2-1.200c-.1-.1-.3-.2-.6-.3z"/></svg><span>Une autre question&nbsp;? Mamadou vous&nbsp;répond</span></a>
+</div></section>
+
+<section class="offert" id="gratuit">
+  <div class="haut"><div class="in">
+    <h2>Vous préférez attendre un peu&nbsp;?</h2>
+    <p>Prenez le petit guide gratuit. Il vous sert dès cette nuit.</p>
+    <div class="duo"><img src="img/petit-guide.webp" alt="Couverture du petit guide : Bébé se réveille encore ?" width="456" height="912" loading="lazy" decoding="async"><div><p class="gl">5 choses à&nbsp;vérifier cette&nbsp;nuit</p><p>6 petites pages</p></div></div>
+  </div></div>
+  <div class="bas"><div class="in">
+    <ul>
+      <li>Les 5 vérifications, dans l’ordre</li>
+      <li>Où toucher pour savoir s’il a trop chaud</li>
+      <li>La liste du soir, à cocher</li>
+      <li>Quand aller au centre de santé</li>
+    </ul>
+    <label class="oui"><input class="case" type="checkbox" id="oui"><span>Oui, Mamadou peut me réécrire deux fois au sujet du sommeil de bébé.</span></label>
+    <a class="btn fonce" id="cadeau" href="https://wa.me/224615434488?text=Bonjour%20Mamadou%2C%20je%20voudrais%20le%20petit%20guide%20gratuit%20%C2%AB%20B%C3%A9b%C3%A9%20se%20r%C3%A9veille%20encore%20%3F%20%C2%BB."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.3-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3A2.900 2.900 0 0 0 6.900 10a5.100 5.100 0 0 0 1.100 2.700 11.500 11.500 0 0 0 4.400 3.900c1.600.7 2.300.8 3.100.6a2.600 2.600 0 0 0 1.700-1.200 2.100 2.100 0 0 0 .2-1.200c-.1-.1-.3-.2-.6-.3z"/></svg><span>Le recevoir sur WhatsApp</span></a>
+    <p class="petit">Le message est déjà écrit, vous n’avez qu’à l’envoyer. Mamadou vous répond avec le guide. La case n’est pas obligatoire.</p>
+  </div></div>
+</section>
+</main>
+
+<footer><div class="in">
+  <p>Bébé a de la fièvre&nbsp;? Centre de santé le jour même. Il respire mal ou ne peut plus téter&nbsp;? <span class="nb">Allez-y</span> tout de suite. Le guide ne remplace pas un soignant.</p>
+  <p>YB Digiora, Conakry. WhatsApp : <a class="nb" href="https://wa.me/224615434488">+224 615 43 44 88</a><br><a href="https://ybdigiora.com/">ybdigiora.com</a></p>
+  <p>Les personnes en photo illustrent la page. Elles n’ont pas de lien avec le guide.</p>
+</div></footer>
+
+<div class="suivre" id="suivre"><div class="in"><a class="btn" href="https://boutique.ybdigiora.com/mon-bebe-dort/checkout">Recevoir le guide, 35&nbsp;000&nbsp;GNF</a></div></div>
+
+<script>
+(function(){
+var c=document.getElementById("oui"),l=document.getElementById("cadeau"),base=l.href;
+function maj(){l.href=base+(c.checked?encodeURIComponent(" Oui, vous pouvez me réécrire au sujet du sommeil de bébé."):"")}
+c.addEventListener("change",maj);maj();
+document.querySelectorAll("a[data-yt]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+a.dataset.yt+"?autoplay=1&rel=0&playsinline=1";f.title="Vidéo";f.allow="autoplay; encrypted-media; fullscreen";f.allowFullscreen=true;var d=document.createElement("div");d.className="video";d.appendChild(f);a.replaceWith(d)})});
+/* le bouton qui suit : seulement quand aucun autre bouton d'achat, ni le guide gratuit, n'est à l'écran */
+var s=document.getElementById("suivre");
+if("IntersectionObserver" in window){
+  var vus=new Set(),passe=false,h=document.querySelector("header");
+  var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)vus.add(e.target);else vus.delete(e.target)});passe=h.getBoundingClientRect().bottom<=0;s.classList.toggle("vu",passe&&!vus.size)});
+  [h].concat([].slice.call(document.querySelectorAll(".prix,.pas,.offert,footer"))).forEach(function(x){o.observe(x)});
+}
+})();
+</script>
+</body>
+</html>
