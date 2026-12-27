@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ybdigiora.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mon Ramadan 2027 : guide et planning de 30 jours</title>
+<meta name="description" content="30 jours à cocher, 20 invocations avec la prononciation, le Coran en 30 jours et le jeûne selon le rite malikite. Un PDF pour votre téléphone.">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#DDF1EA">
+<link rel="icon" href="../favicon.png">
+<link rel="canonical" href="https://ybdigiora.com/guide-ramadan/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cette année, ne laissez pas le Ramadan passer sans programme">
+<meta property="og:description" content="30 jours à cocher, 20 invocations et le jeûne selon le rite malikite.">
+<meta property="og:url" content="https://ybdigiora.com/guide-ramadan/">
+<meta property="og:image" content="https://ybdigiora.com/guide-ramadan/img/partage.jpg">
+<link rel="preload" href="fonts/el-messiri-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Messiri;src:url(fonts/el-messiri-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Fig;src:url(fonts/figtree-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Fig;src:url(fonts/figtree-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Invocation;src:url(fonts/amiri-invocation.woff2) format("woff2");font-weight:400;font-display:swap}
+:root{color-scheme:only light;--u:calc(min(100vw,480px)/390);--vert:#0E7A5F;--nuit:#0B4A3A;--texte:#3D5C53;--menthe:#DDF1EA;--clair:#F1F9F6;--trait:#C4E2D8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#fff;color:var(--texte);font:500 17px/1.5 Fig,system-ui,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:var(--vert)}
+b{color:var(--nuit);font-weight:700}
+.nb{white-space:nowrap}
+.in{max-width:480px;margin:0 auto;padding:0 calc(var(--u)*22)}
+section{padding:46px 0}
+h1,h2{font-family:Messiri,Georgia,serif;color:var(--nuit);font-weight:700}
+h1{font-size:calc(var(--u)*30);line-height:1.14}
+h2{font-size:calc(var(--u)*28);line-height:1.16}
+h2+p{margin-top:12px}
+p+p{margin-top:12px}
+.btn{display:block;background:var(--vert);color:#fff;text-decoration:none;text-align:center;font:700 calc(var(--u)*19)/1.2 Fig,system-ui,sans-serif;padding:19px 12px;border-radius:32px}
+.btn:active{background:#0B644E}
+.btn:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--nuit);outline-offset:3px}
+
+/* haut de page */
+.tete{background:var(--menthe)}
+.tete .cadre{position:relative;max-width:480px;margin:0 auto}
+.tete .cadre>img{width:100%;height:auto}
+.marque{position:absolute;left:calc(var(--u)*22);top:18px;display:flex;align-items:center;gap:10px;font:700 15px Fig,system-ui,sans-serif;color:var(--nuit);white-space:nowrap}
+.marque img{width:34px;height:34px;border-radius:50%}
+.haut{padding:20px 0 0}
+.mois{display:block;width:100%;height:auto;margin-top:20px}
+.haut .chapo{margin-top:16px;font-size:16.5px;line-height:1.42}
+.haut .btn{margin-top:18px}
+.payer{display:flex;align-items:center;gap:9px;margin-top:18px;font-size:14px;line-height:1.3}
+.payer img{height:38px;width:38px;border-radius:8px;flex:none}
+.payer img.c{height:29px;width:41.5px;border-radius:5px}
+.payer span{margin-left:5px}
+
+/* une journee */
+.jour{background:var(--menthe)}
+.carte{background:#fff;border-radius:18px;margin-top:24px;padding:20px 18px 20px}
+.carte .j{display:flex;justify-content:space-between;align-items:baseline;font:700 23px/1.1 Messiri,Georgia,serif;color:var(--nuit)}
+.carte .j span{font:500 14.5px Fig,system-ui,sans-serif;color:var(--vert)}
+.cases{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.cases label{white-space:nowrap}
+.cases label,.carte .large{display:flex;align-items:center;gap:8px;border:1.5px solid var(--trait);border-radius:10px;padding:8px 12px 8px 9px;font-size:16px;line-height:1.35;color:var(--nuit)}
+.case{appearance:none;-webkit-appearance:none;flex:none;width:23px;height:23px;margin:0;border:2px solid var(--vert);border-radius:6px;background:#fff}
+.case:checked{background-color:var(--vert);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cpath d='M4.5 10.5 8.2 14.4 15.6 6' style='fill:none;stroke:%23fff;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round'/%3E%3C/svg%3E");background-size:100% 100%;background-repeat:no-repeat}
+.carte .ligne{margin:14px 2px 0;font-size:16px;line-height:1.4}
+.carte .large{margin-top:12px}
+.jour .note{margin-top:16px;font-size:16px}
+
+/* invocation */
+.inv{border:1.5px solid var(--trait);border-radius:18px;margin-top:24px;padding:20px 18px;text-align:center}
+.inv .quand{font-weight:700;color:var(--vert);font-size:15.5px}
+.inv .ar{font:400 calc(var(--u)*29)/1.95 Invocation,serif;color:var(--nuit);margin-top:6px}
+.inv .lat{font-size:17px;line-height:1.45;color:var(--nuit);margin-top:8px}
+.inv .fr{margin-top:10px;padding-top:12px;border-top:1.5px solid var(--trait);font-size:16.5px}
+.inv .ref{margin-top:8px;font-size:14.5px;color:#58766C}
+
+/* contenu */
+.dedans{background:var(--clair)}
+.pages{display:flex;gap:10px;margin-top:22px}
+.pages img{width:calc((100% - 20px)/3);height:auto;border-radius:6px;box-shadow:0 0 0 1px var(--trait),0 10px 22px rgba(11,74,58,.14)}
+.liste{list-style:none;margin-top:20px}
+.liste li{padding:14px 0;border-bottom:1.5px solid var(--trait)}
+.liste li:last-child{border:0}
+.liste b{display:block;font-size:17.5px}
+.video{position:relative;display:block;margin-top:14px;border-radius:18px;overflow:hidden;text-decoration:none;color:#fff;background:var(--nuit)}
+.video img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.video span{display:flex;align-items:center;gap:12px;padding:13px 16px;font-weight:700;font-size:16.5px;line-height:1.3}
+.video svg{width:34px;height:34px;flex:none}
+.video iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.suite{margin-top:24px}
+
+/* payer */
+.pas ol{list-style:none;counter-reset:n;margin-top:22px}
+.pas li{counter-increment:n;position:relative;padding:0 0 20px 50px}
+.pas li::before{content:counter(n);position:absolute;left:0;top:-1px;width:34px;height:34px;border-radius:9px;background:var(--menthe);color:var(--nuit);font:700 17px/34px Fig,system-ui,sans-serif;text-align:center}
+.pas li b{display:block;font-size:17.5px}
+.wa{display:flex;align-items:center;justify-content:center;gap:10px;border:2px solid var(--vert);border-radius:32px;padding:14px 16px;text-decoration:none;font-weight:700;font-size:calc(var(--u)*16.5);line-height:1.25;color:var(--vert);background:#fff}
+.wa svg{width:22px;height:22px;flex:none}
+
+.quest{padding-top:0}
+.q{margin-top:8px}
+.q div{padding:17px 0;border-bottom:1.5px solid var(--trait)}
+.q div:last-child{border:0;padding-bottom:0}
+.q h3{font:700 18px/1.3 Fig,system-ui,sans-serif;color:var(--nuit)}
+.q p{margin-top:5px}
+
+.fin{background:var(--menthe);text-align:center;padding-bottom:42px}
+.fin .date{margin-top:12px}
+.fin .prix{margin-top:18px;font:700 calc(var(--u)*38)/1.1 Messiri,Georgia,serif;color:var(--nuit)}
+.fin .une{margin-top:2px}
+.fin .btn{margin-top:18px}
+.fin .payer{text-align:left}
+.fin .qui{margin-top:28px}
+.fin .wa{margin-top:12px}
+footer{background:var(--menthe);border-top:1.5px solid var(--trait);font-size:14px;line-height:1.5;padding:22px 0 34px;text-align:center}
+footer p+p{margin-top:8px}
+footer a{display:inline-block;padding:6px 2px;font-weight:700}
+</style>
+</head>
+<body>
+<header>
+  <div class="tete"><div class="cadre">
+    <img src="img/homme-mosquee.webp" alt="Un homme en boubou blanc regarde son téléphone devant une mosquée" width="860" height="891">
+    <p class="marque"><img src="../img/logo-96.webp" alt="" width="34" height="34">YB Digiora</p>
+  </div></div>
+  <div class="haut"><div class="in">
+    <h1>Cette année, ne laissez pas le Ramadan passer sans programme</h1>
+    <svg class="mois" viewBox="-1 -1 346 100" role="img" aria-label="Un mois de 30 cases, les 4 premières cochées"><g text-anchor="middle" font-family="Fig,sans-serif" font-weight="700" font-size="12" fill="#4C7F70"><rect x="0.0" y="0.0" width="28" height="28" rx="6" fill="#0E7A5F" stroke="#0E7A5F" stroke-width="1.4"/><path d="M8.0 14.5l4.500 4.800 8.200-9.400" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="34.6" y="0.0" width="28" height="28" rx="6" fill="#0E7A5F" stroke="#0E7A5F" stroke-width="1.4"/><path d="M42.6 14.5l4.500 4.800 8.200-9.400" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="69.2" y="0.0" width="28" height="28" rx="6" fill="#0E7A5F" stroke="#0E7A5F" stroke-width="1.4"/><path d="M77.2 14.5l4.500 4.800 8.200-9.400" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="103.8" y="0.0" width="28" height="28" rx="6" fill="#0E7A5F" stroke="#0E7A5F" stroke-width="1.4"/><path d="M111.8 14.5l4.500 4.800 8.200-9.400" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="138.4" y="0.0" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="152.4" y="18.6">5</text><rect x="173.0" y="0.0" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="187.0" y="18.6">6</text><rect x="207.6" y="0.0" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="221.6" y="18.6">7</text><rect x="242.2" y="0.0" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="256.2" y="18.6">8</text><rect x="276.8" y="0.0" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="290.8" y="18.6">9</text><rect x="311.4" y="0.0" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="325.4" y="18.6">10</text><rect x="0.0" y="34.6" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="14.0" y="53.2">11</text><rect x="34.6" y="34.6" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="48.6" y="53.2">12</text><rect x="69.2" y="34.6" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="83.2" y="53.2">13</text><rect x="103.8" y="34.6" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="117.8" y="53.2">14</text><rect x="138.4" y="34.6" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="152.4" y="53.2">15</text><rect x="173.0" y="34.6" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="187.0" y="53.2">16</text><rect x="207.6" y="34.6" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="221.6" y="53.2">17</text><rect x="242.2" y="34.6" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="256.2" y="53.2">18</text><rect x="276.8" y="34.6" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="290.8" y="53.2">19</text><rect x="311.4" y="34.6" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="325.4" y="53.2">20</text><rect x="0.0" y="69.2" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="14.0" y="87.8">21</text><rect x="34.6" y="69.2" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="48.6" y="87.8">22</text><rect x="69.2" y="69.2" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="83.2" y="87.8">23</text><rect x="103.8" y="69.2" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="117.8" y="87.8">24</text><rect x="138.4" y="69.2" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="152.4" y="87.8">25</text><rect x="173.0" y="69.2" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="187.0" y="87.8">26</text><rect x="207.6" y="69.2" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="221.6" y="87.8">27</text><rect x="242.2" y="69.2" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="256.2" y="87.8">28</text><rect x="276.8" y="69.2" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="290.8" y="87.8">29</text><rect x="311.4" y="69.2" width="28" height="28" rx="6" fill="#fff" stroke="#A9D3C5" stroke-width="1.4"/><text x="325.4" y="87.8">30</text></g></svg>
+    <p class="chapo">30 jours à cocher, 20 invocations et le jeûne selon le rite malikite.</p>
+    <a class="btn" href="https://boutique.ybdigiora.com/ramadan2027/checkout">Recevoir le guide, 20&nbsp;000&nbsp;GNF</a>
+    <p class="payer"><img src="../img/paiement-om.webp" alt="Orange Money"><img src="../img/paiement-mtn.webp" alt="MTN"><img class="c" src="../img/paiement-visa.webp" alt="Visa"><img class="c" src="../img/paiement-mastercard.webp" alt="Mastercard"><span>Sur votre téléphone tout&nbsp;de&nbsp;suite</span></p>
+  </div></div>
+</header>
+
+<main>
+<section><div class="in">
+  <h2>«&nbsp;Ce Ramadan, je vais lire tout le Coran.&nbsp;»</h2>
+  <p>On se le promet chaque année. Puis il y a le travail, l'école, le marché, la fatigue. Après une semaine on lâche, et le mois passe trop vite.</p>
+  <p>Avec le planning, vous savez quoi faire aujourd'hui. Et si vous manquez un jour, vous reprenez le lendemain.</p>
+</div></section>
+
+<section class="jour"><div class="in">
+  <h2>Voici votre premier jour</h2>
+  <div class="carte">
+    <p class="j">Jour 1 <span>sur 30</span></p>
+    <div class="cases">
+      <label><input class="case" type="checkbox" checked>Jeûne</label><label><input class="case" type="checkbox" checked>Soubh</label><label><input class="case" type="checkbox" checked>Zohr</label><label><input class="case" type="checkbox" checked>Asr</label><label><input class="case" type="checkbox">Maghrib</label><label><input class="case" type="checkbox">Icha</label><label><input class="case" type="checkbox">Tarawih</label><label><input class="case" type="checkbox">Coran : juz 1</label>
+    </div>
+    <p class="ligne"><b>Invocation du jour :</b> n°1, pour rompre le jeûne.</p>
+    <label class="large"><input class="case" type="checkbox"><span><b>Bonne action :</b> appelez votre mère ou votre père, juste pour prendre des nouvelles.</span></label>
+  </div>
+  <p class="note">Touchez une case pour essayer. Dans votre planning, elles restent cochées sur votre téléphone, sans rien installer.</p>
+</div></section>
+
+<section><div class="in">
+  <h2>Vous ne lisez pas l'arabe&nbsp;?</h2>
+  <p>Chaque invocation est aussi écrite avec nos lettres, et traduite en français. Voici la première des 20.</p>
+  <div class="inv">
+    <p class="quand">Au moment de rompre le jeûne</p>
+    <p class="ar" lang="ar" dir="rtl">ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ</p>
+    <p class="lat">Dhahaba z-zama'ou, wa-btallati l-'ouroûqou, wa thabata l-ajrou in châ'a Llâh.</p>
+    <p class="fr">«&nbsp;La soif est partie, les veines sont humidifiées, et la récompense est acquise, si Allah le veut.&nbsp;»</p>
+    <p class="ref">Abou Dawoud n°&nbsp;2357</p>
+  </div>
+</div></section>
+
+<section class="dedans"><div class="in">
+  <h2>Dans le guide</h2>
+  <p>Plus de 60 pages, avec de grosses lettres. Le fichier fait moins de 500&nbsp;Ko, il passe même avec une petite connexion.</p>
+  <div class="pages"><img src="img/couverture.webp" alt="Couverture du guide" width="300" height="533" loading="lazy"><img src="img/regles.webp" alt="Page sur ce qui annule le jeûne" width="300" height="533" loading="lazy"><img src="img/planning.webp" alt="Page du planning à cocher" width="300" height="533" loading="lazy"></div>
+  <ul class="liste">
+    <li><b>Le jeûne selon le rite malikite</b>Ce qui l'annule, qui est dispensé, comment rattraper un jour.</li>
+    <li><b>Lire le Coran en 30 jours</b>4 pages après chaque prière. Ou 2 pages si vous débutez, pour en lire la moitié.</li>
+    <li><b>Les Tarawih et la prière de la nuit</b>Étape par étape.</li>
+    <li><b>Les 10 dernières nuits, la <span class="nb">Zakat al-Fitr</span> et l'Aïd</b>Quoi faire, et quand.</li>
+    <li><b>Les références</b>Tous les versets et hadiths cités, pour vérifier avec votre imam.</li>
+  </ul>
+  <a class="video" href="https://youtu.be/N0VM2WMlkBw" data-yt="N0VM2WMlkBw"><img src="img/video.webp" alt="" width="780" height="439" loading="lazy"><span><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#fff"/><path d="M13.500 10.500v13l11-6.500z" fill="#0E7A5F"/></svg>Voir le guide en vidéo (1&nbsp;min&nbsp;24)</span></a>
+  <a class="btn suite" href="https://boutique.ybdigiora.com/ramadan2027/checkout">Recevoir le guide, 20&nbsp;000&nbsp;GNF</a>
+</div></section>
+
+<section class="pas"><div class="in">
+  <h2>Comment payer</h2>
+  <ol>
+    <li><b>Touchez «&nbsp;Recevoir le guide&nbsp;»</b>Écrivez votre nom, votre <span class="nb">e-mail</span> et votre numéro.</li>
+    <li><b>Choisissez votre moyen de paiement</b>Orange Money, MTN ou votre carte bancaire.</li>
+    <li><b>Confirmez sur votre téléphone</b>Tapez votre code secret. Avec Orange Money, si rien ne s'affiche, composez *146#.</li>
+    <li><b>Téléchargez le guide</b>Il est prêt dès que votre paiement est confirmé. Vous le retrouvez ensuite à «&nbsp;Mes achats&nbsp;», avec votre <span class="nb">e-mail</span>.</li>
+  </ol>
+  <a class="wa" href="https://wa.me/224615434488?text=Bonjour%2C%20je%20n%27arrive%20pas%20%C3%A0%20payer%20le%20guide%20Ramadan."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500a9.500 9.500 0 0 0-8.200 14.300L2.500 21.500l4.800-1.300A9.500 9.500 0 1 0 12 2.500z" fill="none" stroke="#0E7A5F" stroke-width="2" stroke-linejoin="round"/><path d="M8.300 9.500h7.400M8.300 13.500h5" stroke="#0E7A5F" stroke-width="2" stroke-linecap="round"/></svg><span>Ça bloque, ou vous n'avez pas d'<span class="nb">e-mail</span>&nbsp;? Écrivez-nous sur WhatsApp</span></a>
+</div></section>
+
+<section class="quest"><div class="in">
+  <h2>Avant d'acheter</h2>
+  <div class="q">
+    <div><h3>Je préfère le papier.</h3><p>Vous pouvez imprimer le guide et cocher au stylo.</p></div>
+    <div><h3>Est-ce qu'il donne les heures de prière&nbsp;?</h3><p>Non, elles changent selon la ville. Suivez celles de votre mosquée.</p></div>
+    <div><h3>Le guide suit quel rite&nbsp;?</h3><p>Le rite malikite, suivi par la majorité en Guinée. Quand les autres rites ne disent pas la même chose, le guide vous le signale.</p></div>
+    <div><h3>Je suis malade, ou enceinte.</h3><p>Le guide explique qui est dispensé du jeûne. Pour votre santé, demandez à votre médecin.</p></div>
+  </div>
+</div></section>
+
+<section class="fin"><div class="in">
+  <h2>Le Ramadan est attendu vers le 8&nbsp;février 2027</h2>
+  <p class="date">La date exacte dépend de la lune. Dans le guide, la préparation commence 2&nbsp;semaines avant.</p>
+  <p class="prix">20&nbsp;000&nbsp;GNF</p>
+  <p class="une">à payer une seule fois</p>
+  <a class="btn" href="https://boutique.ybdigiora.com/ramadan2027/checkout">Recevoir le guide</a>
+  <p class="payer"><img src="../img/paiement-om.webp" alt="Orange Money"><img src="../img/paiement-mtn.webp" alt="MTN"><img class="c" src="../img/paiement-visa.webp" alt="Visa"><img class="c" src="../img/paiement-mastercard.webp" alt="Mastercard"><span>Sur votre téléphone tout&nbsp;de&nbsp;suite</span></p>
+  <p class="qui">Une question avant d'acheter&nbsp;? Mamadou, de YB&nbsp;Digiora, vous répond.</p>
+  <a class="wa" href="https://wa.me/224615434488?text=Bonjour%20Mamadou%2C%20j%27ai%20une%20question%20sur%20le%20guide%20Ramadan."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500a9.500 9.500 0 0 0-8.200 14.300L2.500 21.500l4.800-1.300A9.500 9.500 0 1 0 12 2.500z" fill="none" stroke="#0E7A5F" stroke-width="2" stroke-linejoin="round"/><path d="M8.300 9.500h7.400M8.300 13.500h5" stroke="#0E7A5F" stroke-width="2" stroke-linecap="round"/></svg><span>WhatsApp : +224 615 43 44 88</span></a>
+</div></section>
+</main>
+
+<footer><div class="in">
+  <p>YB Digiora, Conakry<br><a href="https://ybdigiora.com/">ybdigiora.com</a></p>
+  <p>La personne en photo illustre la page. Elle n'a pas de lien avec le guide.</p>
+</div></footer>
+<script>
+document.querySelectorAll("a[data-yt]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+a.dataset.yt+"?autoplay=1&rel=0&playsinline=1";f.title="Vidéo";f.allow="autoplay; encrypted-media; fullscreen";f.allowFullscreen=true;var d=document.createElement("div");d.className="video";d.appendChild(f);a.replaceWith(d)})});
+</script>
+</body>
+</html>
