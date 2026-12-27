@@ -213,7 +213,7 @@ footer a:focus-visible{outline-color:#fff}
 
   <div id="e2" class="ciel asr" hidden><span class="disque"></span><div class="in">
     <p class="haut-q">Question 2 sur 3<svg viewBox="0 0 64 25" aria-hidden="true"><path d="M0 25V12.38A13.26 13.26 0 0 1 8.5 0A13.26 13.26 0 0 1 17 12.38V25z" fill="#1A1F45"/><path d="M23.5 25V12.38A13.26 13.26 0 0 1 32 0A13.26 13.26 0 0 1 40.5 12.38V25z" fill="#1A1F45"/><path d="M47 25V12.38A13.26 13.26 0 0 1 55.5 0A13.26 13.26 0 0 1 64 12.38V25z" fill="#E5AE33"/></svg></p>
-    <h2 tabindex="-1" id="t2">Chaque année, qu’est-ce qui vous arrête&nbsp;?</h2>
+    <h2 tabindex="-1" id="t2">Chaque année, <span class="nb">qu’est-ce</span> qui vous arrête&nbsp;?</h2>
     <div id="r2"></div>
     <div class="bas"><button type="button" class="lien" data-va="1">Retour</button><a class="lien" href="#guide">Passer</a></div>
   </div></div>
@@ -264,7 +264,7 @@ footer a:focus-visible{outline-color:#fff}
 <section><div class="in">
   <h2>Regardez dedans</h2>
   <p>Plus de 60 pages avec de grosses lettres, faites pour un téléphone.</p>
-  <div class="pages"><figure><img src="img/p-planning.webp" alt="Le planning, page du guide" width="500" height="810" loading="lazy"><figcaption><b>Le planning</b>Vous cochez chaque jour, dans le PDF ou en ligne.</figcaption></figure><figure><img src="img/p-jeune.webp" alt="Ce qui annule le jeûne, page du guide" width="500" height="810" loading="lazy"><figcaption><b>Ce qui annule le jeûne</b>Et ce qui ne l’annule pas.</figcaption></figure><figure><img src="img/p-coran.webp" alt="Le Coran en 30 jours, page du guide" width="500" height="810" loading="lazy"><figcaption><b>Le Coran en 30 jours</b>Le programme complet, et une version allégée.</figcaption></figure><figure><img src="img/p-nuits.webp" alt="Les 10 dernières nuits, page du guide" width="500" height="810" loading="lazy"><figcaption><b>Les 10 dernières nuits</b>Quoi faire, nuit après nuit.</figcaption></figure></div>
+  <div class="pages"><figure><img src="img/p-planning.webp" alt="Le planning, page du guide" width="500" height="810" loading="lazy"><figcaption><b>Le planning</b>Vous cochez en ligne, sans rien installer, ou dans le PDF.</figcaption></figure><figure><img src="img/p-jeune.webp" alt="Ce qui annule le jeûne, page du guide" width="500" height="810" loading="lazy"><figcaption><b>Ce qui annule le jeûne</b>Et ce qui ne l’annule pas.</figcaption></figure><figure><img src="img/p-coran.webp" alt="Le Coran en 30 jours, page du guide" width="500" height="810" loading="lazy"><figcaption><b>Le Coran en 30 jours</b>Le programme complet, et une version allégée.</figcaption></figure><figure><img src="img/p-nuits.webp" alt="Les 10 dernières nuits, page du guide" width="500" height="810" loading="lazy"><figcaption><b>Les 10 dernières nuits</b>Quoi faire, nuit après nuit.</figcaption></figure></div>
   <ul class="liste">
     <li><b>Avant le premier jour</b>La liste des choses à préparer deux semaines avant.</li>
     <li><b>Les Tarawih et la prière de la nuit</b>Étape par étape.</li>
@@ -300,6 +300,7 @@ footer a:focus-visible{outline-color:#fff}
 
 <section class="quest"><div class="in">
   <h2>Avant d’acheter</h2>
+  <div class="q1"><h3>Comment cocher les cases&nbsp;?</h3><p>Sur Android comme sur iPhone, vous avez deux façons.</p><p><b>Sans rien installer.</b> Un planning en ligne vient avec le guide. Vous touchez une case, et elle reste cochée sur votre téléphone.</p><p><b>Dans le PDF.</b> Ouvrez-le avec une appli gratuite, comme Acrobat Reader. Le lecteur déjà dans votre téléphone ne coche pas toujours.</p></div>
   <div class="q1"><h3>Je préfère le papier.</h3><p>Vous pouvez imprimer le guide et cocher au stylo.</p></div>
   <div class="q1"><h3>Est-ce qu’il donne les heures de prière&nbsp;?</h3><p>Non, elles changent selon la ville. Suivez celles de votre mosquée.</p></div>
   <div class="q1"><h3>Le guide suit quel rite&nbsp;?</h3><p>Le rite malikite, suivi par la majorité en Guinée. Quand les autres rites ne disent pas la même chose, le guide vous le signale.</p></div>
@@ -324,7 +325,8 @@ footer a:focus-visible{outline-color:#fff}
 <footer><div class="in">
   <p>YB Digiora, Conakry<br><a href="https://ybdigiora.com/">ybdigiora.com</a></p>
   <p>Ce guide ne remplace pas l’avis d’un savant. Pour un cas particulier, demandez à l’imam de votre quartier.</p>
-  <p>Vos réponses aux questions restent dans votre téléphone. La personne en photo illustre la page, elle n’a pas de lien avec le guide.</p>
+  <p>Un outil de Facebook compte les visites de cette page et mesure nos publicités, avec des cookies. Vos réponses aux questions ne lui sont pas envoyées, elles restent dans votre téléphone.</p>
+  <p>La personne en photo illustre la page, elle n’a pas de lien avec le guide.</p>
 </div></footer>
 
 <div class="barre" id="barre"><div class="in"><p>Le guide complet<b>20&nbsp;000&nbsp;GNF</b></p><a id="b-a" href="#guide">Voir le guide</a></div></div>
@@ -407,6 +409,24 @@ if("IntersectionObserver" in window){
 }
 barre();
 })();
+</script>
+<script>
+/* Visites comptées dans le pixel Meta de la boutique : une seule par ouverture, après l'affichage de la page.
+   Ni les clics, ni les réponses, ni aucun achat ne partent d'ici : la boutique s'en charge. */
+(function(w,d){
+if(location.hostname!=="ybdigiora.com")return;
+var id="1017824490874726",c=navigator.connection||{};
+w.addEventListener("load",function(){setTimeout(function(){
+  /* réseau faible ou économie de données : une petite image compte la visite, sans charger les 320 Ko de l'outil */
+  if(c.saveData||/[23]g/.test(c.effectiveType||"")){new Image().src="https://www.facebook.com/tr?id="+id+"&ev=PageView&noscript=1&dl="+encodeURIComponent(location.href);return}
+  if(w.fbq)return;
+  var n=w.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  w._fbq=n;n.push=n;n.loaded=true;n.version="2.0";n.queue=[];
+  n.disablePushState=true; /* les étapes du sondage ne comptent pas comme des visites */
+  var s=d.createElement("script");s.async=true;s.src="https://connect.facebook.net/en_US/fbevents.js";d.head.appendChild(s);
+  w.fbq("set","autoConfig",false,id);w.fbq("init",id);w.fbq("track","PageView");
+},0)});
+})(window,document);
 </script>
 </body>
 </html>
