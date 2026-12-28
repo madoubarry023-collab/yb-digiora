@@ -88,7 +88,8 @@ section{margin-top:24px}
 .barre .c b{color:var(--ink)}
 .av{height:4px;background:var(--tint);border-radius:2px;overflow:hidden}
 .av i{display:block;height:4px;background:var(--blue)}
-.theme{margin-top:22px;font-size:13.5px;color:var(--mut)}
+.theme{margin-top:22px;font-size:13.5px;color:var(--mut);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.niveau{flex:none;display:flex;align-items:center;gap:5px;white-space:nowrap}.niveau::before{content:"";width:26px;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--blue) var(--part),var(--line) var(--part))}.n1{--part:33%}.n2{--part:66%}.n3{--part:100%}
 .q{margin-top:6px;font-size:18.5px;line-height:1.38;font-weight:600}
 .rep{margin-top:18px}
 .rep button{display:flex;align-items:center;gap:12px;width:100%;min-height:54px;padding:9px 12px;margin-bottom:9px;border:1.5px solid var(--line);border-radius:12px;font-size:15.5px;line-height:1.35}
@@ -226,6 +227,7 @@ input::placeholder{color:var(--mut)}
 .cpt label{display:block;margin-top:14px;font-weight:600;font-size:14.5px}.cpt input{margin-top:6px}.cpt .s{margin-top:6px}.cpt .go{margin-top:12px}
 .err{color:var(--red);font-size:14.5px;margin-top:10px}.err:empty{display:none}
 .lien-s{display:block;width:100%;min-height:46px;margin-top:6px;text-align:center;font-weight:600;font-size:14.5px;color:var(--blue)}.lien-s.rouge{color:var(--red)}
+.grecaptcha-badge{visibility:hidden}.avec{margin-top:18px}.avec .go2{gap:10px}.avec .go2+.go2{margin-top:10px}.avec svg{flex:none}
 
 /* la version du site, tes données, ajouter à l'écran */
 .ecr{margin-top:14px}
@@ -249,9 +251,11 @@ a.go{text-decoration:none}
 <p>Tes réponses, tes points, ton dossier et ton nom de joueur restent dans ton téléphone. Rien ne nous est envoyé.</p>
 <h2>Avec un compte</h2>
 <ul><li><b>Ton e-mail</b>, pour te reconnaître. Les autres joueurs ne le voient jamais.</li><li><b>Ton mot de passe</b>, protégé par Google. Nous ne pouvons pas le lire.</li><li><b>Ta sauvegarde</b>, avec ton concours, tes réponses, tes points et les cases cochées de ton dossier. Les autres joueurs ne la voient pas.</li><li><b>Ta ligne au classement</b>, avec ton nom de joueur, ton logo et tes points de la semaine. Les autres joueurs connectés la voient.</li></ul>
+
 <h2>Où c'est gardé</h2>
 <p>Les comptes et les sauvegardes sont chez Google, avec son service Firebase. YB Digiora y a accès pour faire marcher l'application.</p>
 <p>Google garde aussi l'adresse internet de ton appareil quelques semaines, pour la sécurité. GitHub, qui affiche notre site, la note aussi.</p>
+
 <h2>Ce que nous ne faisons pas</h2>
 <p>Nous ne vendons pas tes données et nous n'affichons pas de publicité. L'application ne demande ni tes contacts, ni ta position, ni tes photos.</p>
 <h2>Supprimer ton compte</h2>
