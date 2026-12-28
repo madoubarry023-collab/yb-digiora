@@ -67,7 +67,7 @@ cine.addEventListener("close",()=>{cv.pause();cv.removeAttribute("src");cv.remov
 const find=$("#find"),q=$("#q"),found=$("#found");
 const norm=s=>s.toLowerCase().replace(/œ/g,"oe").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
 const goods=$$("[data-k]").map(el=>({el,t:el.dataset.t,k:" "+norm(el.dataset.t+" "+el.dataset.k),
-  w:el.matches("[data-film]")?"Regarder la vidéo":el.matches(".prod")?"Produit digital":"Service, sur devis"}));
+  w:el.dataset.w?el.dataset.w:el.matches("[data-film]")?"Regarder la vidéo":el.matches(".prod")?"Produit digital":"Service, sur devis"}));
 const small=new Set(["un","une","le","la","les","de","des","du","pour","mon","ma","mes","je","veux","et","en","a","l","d"]);
 function search(){
   const all=norm(q.value).split(" ").filter(Boolean),ws=all.filter(w=>!small.has(w));

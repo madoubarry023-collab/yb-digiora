@@ -509,3 +509,15 @@ dialog::backdrop{background:rgba(11,18,32,.55)}
 @media(min-width:1000px) and (max-width:1219px){.p-btns{width:124px;grid-template-columns:minmax(0,1fr)}.p-btns span+span{display:none}}
 @media(max-width:345px){.film b{font-size:12.5px}.lib{font-size:12px}.draw{width:92px}.ray b{font-size:13.5px}.ray span{padding:0 10px 9px;font-size:12px}.row,.last .row,.opts{grid-template-columns:minmax(0,1fr)}h1{font-size:26px}h2{font-size:21px}.big{font-size:21px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+/* encart Concours 224, sous les produits */
+.appli{margin-top:20px;padding:18px 16px 8px}
+.a-haut{display:flex;flex-wrap:wrap;gap:16px 14px}
+.a-haut img{flex:none;width:56px;height:56px;border-radius:14px}
+.a-txt{flex:1;min-width:0}
+.a-txt h3{font-size:18px;line-height:1.25}
+.a-txt p:not(.kind){margin-top:5px;font-size:14.5px;line-height:1.5}
+.a-haut .btn{flex:none;width:100%}
+.a-pages{display:flex;flex-wrap:wrap;column-gap:18px;margin-top:14px;font-size:14px}
+.a-pages span{flex:0 0 100%;line-height:1.4}
+.a-pages a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--blue)}
+@media(min-width:760px){.appli{padding:22px 24px 8px}.a-haut{flex-wrap:nowrap;align-items:center;gap:20px}.a-haut img{width:72px;height:72px;border-radius:18px}.a-haut .btn{width:auto}.a-pages{align-items:center;border-top:1px solid var(--line);margin-top:18px;padding-top:6px}.a-pages span{flex:none}}
