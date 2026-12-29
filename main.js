@@ -63,6 +63,11 @@ $$("[data-film]").forEach(a=>a.addEventListener("click",e=>{if(e.ctrlKey||e.meta
 cine.addEventListener("click",e=>{if(e.target===cine||e.target.classList.contains("cine-in")||e.target.closest("[data-close]"))hide(cine)});
 cine.addEventListener("close",()=>{cv.pause();cv.removeAttribute("src");cv.removeAttribute("poster");cv.load()});
 
+/* APK de Concours 224 : sur Android, dans un vrai navigateur, pas dans Facebook ni dans l'application déjà installée */
+{const u=navigator.userAgent;let dedans=matchMedia("(display-mode: standalone)").matches;
+try{dedans=dedans||document.referrer.startsWith("android-app://com.ybdigiora.twa")||sessionStorage.getItem("c224:apk")==="1"}catch(e){}
+if(/Android/.test(u)&&!/FBAN|FBAV|FB_IAB|Instagram|TikTok|musical_ly|BytedanceWebview|Snapchat|; wv\)/i.test(u)&&!dedans)$$(".a-apk").forEach(e=>e.hidden=false)}
+
 /* recherche : accents et majuscules ignorés */
 const find=$("#find"),q=$("#q"),found=$("#found");
 const norm=s=>s.toLowerCase().replace(/œ/g,"oe").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
