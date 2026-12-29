@@ -1,0 +1,14 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.ybdigiora.twa",
+   "sha256_cert_fingerprints": [
+    "5D:FE:51:E7:8A:56:A1:79:0F:FA:8C:D1:75:A3:51:23:03:4F:09:59:34:B8:7B:04:E1:2F:2E:63:D4:51:88:14"
+   ]
+  }
+ }
+]
