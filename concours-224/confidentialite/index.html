@@ -54,7 +54,7 @@ main.nu{padding-bottom:28px}
 .lent span{margin-top:5px;font-size:15px;line-height:1.3;font-weight:600}.lent p{margin-top:3px;font-size:13px;line-height:1.35;color:var(--mut)}
 .lent h2{max-width:170px;margin-top:22px;font-size:23px;line-height:1.2}.lent h2+p{max-width:170px;margin-top:8px}
 .go{flex:1;display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:54px;padding:8px 18px;border-radius:28px;border:1px solid rgba(255,255,255,.4);background:var(--b2) linear-gradient(180deg,var(--b1),var(--b2));color:var(--bt);font-weight:600;font-size:16.5px;line-height:1.25;text-align:center;box-shadow:inset 0 12px 10px -8px rgba(255,255,255,.3),0 8px 18px rgba(20,80,224,.26)}
-.acc .go{position:relative;width:auto;max-width:300px;margin:-30px auto 0;display:flex}
+.acc .go{position:relative;width:100%;max-width:300px;margin:-30px auto 0;display:flex}
 .go[disabled]{opacity:.5}
 .go2{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;padding:8px 18px;border-radius:26px;border:1px solid var(--bord);background:var(--plein);color:var(--ink);font-weight:600;font-size:15.5px;line-height:1.25;text-align:center;box-shadow:var(--omb)}
 .go,.go2,.rep button,.fmt,.tuile{transition:transform .12s}.go:active,.go2:active,.rep button:active,.fmt:active,.tuile:active{transform:scale(.98)}
@@ -86,6 +86,9 @@ nav.tabs ul{display:flex;max-width:460px;margin:0 14px;padding:5px;border-radius
 nav.tabs li{flex:1}
 nav.tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;height:54px;border-radius:27px;font-size:11.5px;line-height:1.2;font-weight:400;color:var(--mut);text-decoration:none}
 nav.tabs i{display:block}
+/* la barre s'en va sans toucher, puis revient : elle glisse et s'efface, sans rien redessiner dans la page. Elle garde un bord sur l'écran, pour que les lecteurs d'écran la trouvent encore */
+nav.tabs{transition:transform .3s cubic-bezier(.4,0,.2,1),opacity .25s}:root[data-menu=non] nav.tabs{transform:translateY(100%);opacity:0}:root[data-menu=non] nav.tabs ul{pointer-events:none}
+@media (prefers-reduced-motion:reduce){nav.tabs{transition:none}:root[data-menu=non] nav.tabs{transform:none}}
 nav.tabs a[aria-current]{background:var(--b2) linear-gradient(180deg,var(--b1),var(--b2));color:var(--bt);font-weight:600}
 nav.tabs svg{display:block}
 
@@ -242,6 +245,7 @@ section{margin-top:26px}
 .rgs .r{width:26px;text-align:center;font-weight:600;font-size:14.5px;color:var(--mut)}.rgs b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .rgs .ini{flex:none;display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--tint);font-size:14.5px}
 .rgs em{flex:none;font-style:normal;font-size:12.5px;color:var(--mut)}.rgs .p{flex:none;margin-left:auto;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rgs .jo{padding:0}.jo button{display:flex;align-items:center;gap:12px;width:100%;min-height:54px;padding:0 6px 0 10px;border-radius:20px}.jo .p{margin-right:-6px}.tp{flex:none;color:var(--mut)}.podium .tp{display:inline-block;vertical-align:-3px;margin-left:2px}.noms{margin-top:18px;text-align:center}
 .rgs .moi{background:var(--b2) linear-gradient(180deg,var(--b1),var(--b2));color:var(--bt)}.rgs .moi .r,.rgs .moi em{color:var(--bt)}
 
 /* arnaques */
@@ -284,7 +288,7 @@ input::placeholder{color:var(--mut)}
 /* la version du site, tes données, ajouter à l'écran */
 .neuve{position:fixed;left:14px;right:14px;bottom:92px;max-width:460px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:7px 7px 7px 20px;border-radius:30px;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.35;z-index:6;box-shadow:0 8px 22px rgba(6,10,30,.3)}
 .neuve[hidden]{display:none}.neuve span{flex:1}.neuve button{min-height:44px;padding:0 18px;border-radius:22px;background:#f6b633;color:#2b1700;font-weight:600}
-.vie h2{margin-top:24px}.vie p{margin-top:6px}.vie ul,.vie ol{margin-top:6px}
+.vie h2{margin-top:24px}.vie h3{margin-top:14px}.vie p{margin-top:6px}.vie ul,.vie ol{margin-top:6px}
 .vie ol{counter-reset:p}.vie ol li{position:relative;padding:5px 0 5px 22px;counter-increment:p}.vie ol li::before{content:counter(p) ".";position:absolute;left:0;font-weight:600;color:var(--gold)}
 .vie .barre a{font-weight:600}.vie>:not(.barre){max-width:34em}
 .pas{margin-top:12px;counter-reset:p}.pas li{display:flex;gap:13px;padding:8px 0;counter-increment:p}.pas li::before{content:counter(p);flex:none;display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--b2);color:var(--bt);font-weight:600;line-height:1}.pas li span{flex:1;padding-top:4px}
@@ -300,7 +304,7 @@ a.go{text-decoration:none}
 .bvn .band{padding:26px 0 0;text-align:center}.bvn .lent{width:172px;height:172px;margin:0 auto;padding:0;justify-content:center}.bvn .band h1{margin-top:16px;font-size:27px}.bvn .band p{margin:8px auto 0;max-width:22em;color:var(--mut)}
 @media (max-height:660px){.bvn .band{padding-top:14px}.bvn .lent{width:120px;height:120px}.bvn .lent .bdg{width:58px;height:58px}.bvn .band h1{font-size:23px;margin-top:10px}}
 .coup{margin-top:6px;margin-bottom:-4px;padding:11px 16px;border-radius:20px;background:var(--moi);font-size:14px}
-.offre{margin-top:14px}.offre .pied{margin-top:12px}.offre .go2{min-width:0}
+.offre{margin-top:14px}.offre .pied{margin-top:12px}.offre .go2{min-width:0}.offre .go{padding-left:12px;padding-right:12px;white-space:nowrap}
 .visite{position:fixed;left:0;top:0;right:0;bottom:0;z-index:8;touch-action:none}
 :root[data-vis=bas] #app,:root[data-vis=gros] .nappe,:root[data-vis=gros] .band .in>:not(.go),:root[data-vis=haut] .nappe,:root[data-vis=haut] .band .in>:not(.haut),:root[data-vis=haut] .haut .bdg,:root[data-vis=haut] .haut h1{opacity:.28}
 :root[data-vis=gros] .band .go{outline:3px solid var(--or);outline-offset:4px}
@@ -341,12 +345,14 @@ a.go{text-decoration:none}
 @media (prefers-reduced-motion:reduce){#ouv s{animation:none}#ouv.part{opacity:0;pointer-events:none;transition:opacity .25s}}
 .fin{z-index:50}.fin::before{content:"";left:0;right:0;top:0;bottom:0;background:linear-gradient(var(--haut),var(--f2) 60%)}.fin p{margin-top:8px;font-size:15.5px;color:var(--mut);text-wrap:balance}.fin>button{margin-top:26px;min-height:44px;padding:0 16px;color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 </style></head><body><main class="nu"><div class="in vie"><div class="barre"><a class="c" href="../">Ouvrir Concours 224</a></div><h1>Tes données, en clair</h1>
-<p>Concours 224 garde le moins possible. Voici quoi, à quel endroit, et comment tout effacer.</p>
+<p>Concours 224 garde le moins possible. Voici quoi, à quel endroit, et comment tout effacer. <a href="#supprimer">Supprimer ton compte</a>.</p>
 <h2>Sans compte</h2>
 <p>Tes réponses, tes points, ton dossier et ton nom de joueur restent dans ton téléphone. Rien ne nous est envoyé.</p>
-<p>Si tu signales une question, c'est toi qui envoies le message sur WhatsApp. Nous voyons alors ton numéro, comme pour tout message.</p>
+<p>Si tu signales une question ou un nom, c'est toi qui envoies le message sur WhatsApp. Nous voyons alors ton numéro, comme pour tout message.</p>
 <h2>Avec un compte</h2>
 <ul><li><b>Ton e-mail</b>, pour te reconnaître. Les autres joueurs ne le voient jamais.</li><li><b>Ton mot de passe</b>, protégé par Google. Nous ne pouvons pas le lire.</li><li><b>Si tu continues avec Google</b>, ton e-mail et le numéro de ton compte Google. Pas ton mot de passe, ni tes messages, ni tes contacts.</li><li><b>Ta sauvegarde</b>, avec ton concours, tes réponses, tes points et les cases cochées de ton dossier. Les autres joueurs ne la voient pas.</li><li><b>Ta ligne au classement</b>, avec ton nom de joueur, ton logo et tes points de la semaine. Les autres joueurs connectés la voient.</li></ul>
+<p>Si tu masques un joueur au classement, c'est noté dans ton téléphone seulement. Nous ne le savons pas, et lui non plus.</p>
+
 
 <h2>Où c'est gardé</h2>
 <p>Les comptes et les sauvegardes sont chez Google, avec son service Firebase. YB Digiora y a accès pour faire marcher l'application.</p>
@@ -354,11 +360,18 @@ a.go{text-decoration:none}
 
 <h2>Ce que nous ne faisons pas</h2>
 <p>Nous ne vendons pas tes données et nous n'affichons pas de publicité. L'application ne demande ni tes contacts, ni ta position, ni tes photos.</p>
-<h2>Supprimer ton compte</h2>
+<h2 id="supprimer">Supprimer ton compte Concours 224</h2>
+<h3>Dans l'application</h3>
 <ol><li>Ouvre <b>Moi</b>, puis <b>Mon compte</b>.</li><li>Touche <b>Supprimer mon compte</b>.</li><li>Confirme, avec ton mot de passe si tu en as un.</li></ol>
-<p>Ton compte, ta sauvegarde et tes lignes au classement sont effacés. Google peut garder des copies de secours jusqu'à 180 jours. Si tu as perdu ton mot de passe, touche d'abord « Mot de passe oublié ».</p>
-<p>Sans compte, touche « Effacer mes réponses » dans <b>Moi</b>.</p>
-<h2>Qui sommes-nous ?</h2>
-<p>Concours 224 est faite par YB Digiora, en Guinée. C'est une application indépendante, sans lien avec le ministère. Une question ? Écris sur WhatsApp au <a href="https://wa.me/224615434488" target="_blank" rel="noopener">+224 615 43 44 88</a>.</p>
-<p class="s">Mise à jour le 28 décembre 2026. Si l'application change ce qu'elle garde, cette page change d'abord.</p>
+<p>Si tu as perdu ton mot de passe, touche d'abord « Mot de passe oublié ».</p>
+<h3>Sans l'application</h3>
+<ol><li>Écris à <a href="mailto:bonjour@ybdigiora.com?subject=Supprimer%20mon%20compte%20Concours%20224">bonjour@ybdigiora.com</a>, avec l'e-mail de ton compte.</li><li>Écris dans l'objet : Supprimer mon compte Concours 224.</li><li>YB Digiora supprime ton compte en 30 jours au plus, puis te répond.</li></ol>
+<h3>Ce qui est effacé</h3>
+<p>Ton compte, ton e-mail, ta sauvegarde et tes lignes au classement. Google peut garder des copies de secours jusqu'à 180 jours.</p>
+<p>Sans compte, touche « Effacer mes réponses » dans <b>Moi</b>.</p>
+<h2>Les noms au classement</h2>
+<p>Ton nom de joueur se voit par les autres. Sont interdits : les insultes, le sexe, la haine, la violence, le nom de quelqu'un d'autre et les numéros de téléphone. YB Digiora retire un nom interdit et peut fermer le compte. Pour signaler un nom ou masquer un joueur, touche-le au classement.</p>
+<h2>Qui sommes-nous ?</h2>
+<p>Concours 224 est faite par YB Digiora, en Guinée. C'est une application indépendante, sans lien avec le ministère. Une question ? Écris sur WhatsApp au <a href="https://wa.me/224615434488" target="_blank" rel="noopener">+224 615 43 44 88</a>.</p>
+<p class="s">Mise à jour le 30 décembre 2026. Si l'application change ce qu'elle garde, cette page change d'abord.</p>
 </div></main></body></html>
