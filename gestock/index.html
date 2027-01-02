@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>if(location.protocol==="http:"&&location.hostname==="ybdigiora.com")location.replace("https:"+location.href.slice(5))</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gestock : vos ventes, votre stock et votre bénéfice sur votre téléphone</title>
+<meta name="description" content="Vous avez vendu, mais gagné combien ? Gestock suit vos ventes, votre stock et votre caisse. 30 jours d’essai gratuit, sans paiement à l’inscription.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#12306B">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%230B1F4A'/%3E%3Cpath d='M11 30h5v8h-5zM18 26h5v12h-5z' fill='%23FF9A2E'/%3E%3Cpath d='M25 21h5v17h-5zM32 17h5v21h-5z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://ybdigiora.com/gestock/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vous avez vendu, mais gagné combien ?">
+<meta property="og:description" content="La réponse est dans votre téléphone. 30 jours d’essai gratuit.">
+<meta property="og:url" content="https://ybdigiora.com/gestock/">
+<meta property="og:image" content="https://ybdigiora.com/gestock/img/partage.jpg">
+<link rel="preload" href="../fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://gestock.babassy.com">
+<style>@font-face{font-family:Inter;src:url(../fonts/inter.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:only light;--n:#0B1F4A;--n2:#04112A;--o:#FF9A2E;--t:#0E2247;--g:#51607D;--f:#F3F5FA;--l:#DDE3EE}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#fff;color:var(--t);font:400 17px/1.5 Inter,system-ui,-apple-system,Roboto,sans-serif;overflow-x:hidden}
+img,svg{display:block}img{max-width:100%;height:auto}
+.in{max-width:520px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-weight:700;letter-spacing:-.028em;text-wrap:balance}
+h2{font-size:clamp(27px,7.6vw,34px);line-height:1.12}
+.nb{white-space:nowrap}
+.haut{background:radial-gradient(120% 60% at 88% 0,#274A8C 0,rgba(39,74,140,0) 62%),linear-gradient(#12306B,var(--n2) 88%);color:#fff;overflow:hidden}
+.marque{display:flex;align-items:center;gap:10px;padding:20px 0 0;font:700 21px/1 Inter,system-ui,sans-serif;letter-spacing:-.02em}
+.marque b{color:var(--o)}
+h1{font-size:clamp(36px,10.9vw,50px);line-height:1.03;letter-spacing:-.04em;padding-top:30px}
+h1 em{font-style:normal;color:var(--o);display:block}
+.haut .sous{color:#D5DFF3;font-size:18px;line-height:1.45;padding:16px 0 24px;max-width:25em}
+.cta{display:flex;align-items:center;justify-content:center;min-height:62px;border-radius:31px;background:linear-gradient(#FFAC4A,#F5871A);color:#071634;font:700 21px/1 Inter,system-ui,sans-serif;letter-spacing:-.015em;text-decoration:none;box-shadow:0 10px 26px rgba(0,5,16,.38);-webkit-tap-highlight-color:transparent}
+.cta:active{transform:scale(.985)}
+.cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.rassure{text-align:center;font-size:15.5px;line-height:1.4;color:#D5DFF3;padding-top:14px}
+.rassure b{color:#fff;font-weight:700}
+.tel{position:relative;width:min(76vw,300px);margin:44px auto 0}
+.cadre{border:7px solid #0A0E17;border-bottom:0;border-radius:36px 36px 0 0;overflow:hidden;background:#F4F6FB;box-shadow:0 0 0 1.5px #6E7F9F,0 24px 60px rgba(0,0,0,.45)}
+.bulle{position:absolute;background:#fff;color:var(--t);border-radius:14px;padding:10px 15px 11px;box-shadow:0 12px 30px rgba(3,12,32,.34);line-height:1.15;white-space:nowrap}
+.bulle span{display:block;font-size:13.5px;color:var(--g);padding-bottom:3px}
+.bulle b{font-size:21px;letter-spacing:-.025em}
+.vendu{left:-9%;top:26%;border:2px solid #3F78D0}
+.gagne{right:-9%;bottom:7%;border:2.5px solid var(--o)}.gagne b{color:#BE4F0B;font-size:25px}
+.quest{padding:60px 0 20px}
+.quest h2{padding-bottom:30px}
+.q{background:var(--f);border-radius:22px;padding:24px 20px 0;margin-bottom:16px;overflow:hidden}
+.q h3{font-size:21px;line-height:1.2}
+.q p{color:var(--g);padding:8px 0 20px}
+.q .vue{border-radius:14px 14px 0 0;overflow:hidden;box-shadow:0 0 0 1px var(--l),0 10px 30px rgba(14,34,71,.1);background:#F4F6FB}
+.etapes{padding:44px 0 56px}
+ol{list-style:none;counter-reset:n;padding-top:24px}
+ol li{counter-increment:n;position:relative;padding:0 0 22px 52px}
+ol li:before{content:counter(n);position:absolute;left:0;top:-2px;width:36px;height:36px;border-radius:50%;background:var(--n);color:#fff;font:700 17px/36px Inter,system-ui,sans-serif;text-align:center}
+ol b{display:block;font-size:18px;letter-spacing:-.015em}
+ol span{color:var(--g)}
+details{border-top:1px solid var(--l)}details:last-of-type{border-bottom:1px solid var(--l)}
+summary{font-weight:700;font-size:17.5px;letter-spacing:-.012em;padding:18px 34px 18px 0;cursor:pointer;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:4px;top:12px;font:400 27px/1.2 Inter,system-ui,sans-serif;color:#BE4F0B}
+details[open] summary:after{content:"–"}
+details p{color:var(--g);padding:0 0 20px}
+.fin{background:linear-gradient(#12306B,var(--n2));color:#fff;text-align:center;padding:56px 0 30px}
+.fin h2{font-size:clamp(30px,8.6vw,38px)}.fin h2 em{font-style:normal;color:var(--o)}
+.fin .cta{margin-top:26px}
+.wa{padding-top:34px;color:#D5DFF3}.wa a{display:inline-block;color:#fff;font-weight:700;font-size:19px;text-decoration:underline;text-decoration-color:rgba(255,255,255,.4);text-underline-offset:4px;padding:6px 0}
+footer{background:var(--n2);color:#9FB0CF;font-size:13.5px;line-height:1.5;text-align:center;padding:10px 0 110px}
+footer p{padding-top:12px}footer a{color:#D5DFF3}
+.barre{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);box-shadow:0 -6px 24px rgba(14,34,71,.14);transition:transform .22s}
+.barre .cta{max-width:480px;margin:0 auto;min-height:54px;font-size:19px;box-shadow:none}
+.barre.non{transform:translateY(120%);visibility:hidden}
+@media (prefers-reduced-motion:reduce){.barre{transition:none}}
+@media (min-width:860px){
+.in{max-width:1000px}
+.haut .in{display:grid;grid-template-columns:1.15fr .85fr;column-gap:60px;align-items:start}
+.marque{grid-column:1/3;padding-top:28px}.haut .cta{max-width:380px}.haut .rassure{max-width:380px}
+h1{font-size:58px;padding-top:56px}.tel{margin-top:40px;grid-column:2;grid-row:2}
+.cartes{display:grid;grid-template-columns:1fr 1fr;gap:20px}.q{margin:0;display:flex;flex-direction:column;justify-content:space-between}
+.etapes .in,.fin .in{max-width:620px}.fin .cta{max-width:380px;margin-left:auto;margin-right:auto}
+.barre{display:none}footer{padding-bottom:40px}}</style>
+</head>
+<body>
+<header class="haut"><div class="in">
+  <p class="marque"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 31h7v11H7zM16 26h7v16h-7z" fill="#FF9A2E"/><path d="M25 20h7v22h-7zM34 14h7v28h-7z" fill="#fff"/><path d="M5 25C17 21 27 15 36 6" fill="none" stroke="#FF9A2E" stroke-width="3.6" stroke-linecap="round"/><path d="M42 1 30.5 3.2 39 12z" fill="#FF9A2E"/></svg><span>Ge<b>stock</b></span></p>
+  <div>
+    <h1>Vous avez vendu, <em>mais gagné combien&nbsp;?</em></h1>
+    <p class="sous">Gestock suit vos ventes, votre stock et votre caisse. Votre bénéfice s’affiche sur votre téléphone.</p>
+    <div id="un"><a class="cta" href="https://gestock.babassy.com/inscription">S’inscrire</a></div>
+    <p class="rassure"><b>30 jours d’essai gratuit.</b><br>Rien à payer à l’inscription.</p>
+  </div>
+  <div class="tel">
+    <div class="cadre"><img src="img/vente.webp" width="600" height="953" alt="Une vente payée dans Gestock, avec le total et le bénéfice"></div>
+    <p class="bulle vendu"><span>Vendu</span><b>5 250 000 GNF</b></p>
+    <p class="bulle gagne"><span>Gagné</span><b>1 050 000 GNF</b></p>
+  </div>
+</div></header>
+
+<main>
+<section class="quest"><div class="in">
+  <h2>Dans votre boutique, ça change quoi&nbsp;?</h2>
+  <div class="cartes">
+  <article class="q"><div><h3>Un client veut un prix&nbsp;?</h3><p>Vous faites le devis et vous l’envoyez sur WhatsApp. S’il est d’accord, le devis devient une vente.</p></div>
+    <div class="vue"><img loading="lazy" src="img/devis.webp" width="640" height="468" alt="Un devis envoyé, avec le bouton Transformer en vente"></div></article>
+  <article class="q"><div><h3>Il vous en reste combien&nbsp;?</h3><p>Vous choisissez à partir de quel nombre vous voulez une alerte. Gestock vous prévient avant la rupture.</p></div>
+    <div class="vue"><img loading="lazy" src="img/alerte.webp" width="640" height="303" alt="La fiche d’un produit, avec le stock et le nombre qui déclenche l’alerte"></div></article>
+  <article class="q"><div><h3>Qui vous doit de l’argent&nbsp;?</h3><p>Les noms et les montants sont écrits. Ce que vous devez aux autres aussi.</p></div>
+    <div class="vue"><img loading="lazy" src="img/contacts.webp" width="640" height="428" alt="La liste des clients qui doivent de l’argent, avec les montants"></div></article>
+  <article class="q"><div><h3>Votre magasin est fermé&nbsp;?</h3><p>Votre boutique en ligne reste ouverte. Vous partagez son lien à vos clients.</p></div>
+    <div class="vue"><img loading="lazy" src="img/boutique.webp" width="640" height="375" alt="La boutique en ligne ouverte, avec le bouton Partager le lien"></div></article>
+  </div>
+</div></section>
+
+<section class="etapes"><div class="in">
+  <h2>S’inscrire, en 3 étapes</h2>
+  <ol>
+    <li><b>Vos coordonnées</b><span>Votre e-mail, votre numéro, votre nom et celui de votre commerce.</span></li>
+    <li><b>Votre mot de passe</b><span>8 caractères au moins.</span></li>
+    <li><b>Le code</b><span>Vous le recevez pour confirmer votre compte.</span></li>
+  </ol>
+  <details><summary>Et après les 30 jours&nbsp;?</summary><p>Le service devient payant. Le prix est affiché dans l’application&nbsp;: touchez «&nbsp;Plus&nbsp;», puis «&nbsp;Abonnement&nbsp;». Vous pouvez arrêter à tout moment, en écrivant à l’équipe de Gestock.</p></details>
+  <details><summary>Il faut installer quelque chose&nbsp;?</summary><p>Non. Gestock s’ouvre dans le navigateur de votre téléphone. Il faut une connexion à Internet.</p></details>
+</div></section>
+
+<section class="fin" id="deux"><div class="in">
+  <h2>Ce soir, à la fermeture, <em>vous saurez.</em></h2>
+  <a class="cta" href="https://gestock.babassy.com/inscription">S’inscrire</a>
+  <p class="rassure"><b>30 jours d’essai gratuit.</b><br>Rien à payer à l’inscription.</p>
+  <p class="wa">Une question&nbsp;? Sur WhatsApp&nbsp;:<br><a href="https://wa.me/224629272831?text=Bonjour%2C%20j%27ai%20une%20question%20sur%20Gestock.">+224 629 27 28 31</a></p>
+</div></section>
+</main>
+<footer><div class="in">
+  <p>Gestock est un service de Babassy.com. Page présentée par <a href="https://ybdigiora.com/">YB&nbsp;Digiora</a>, Conakry.</p>
+  <p>Un outil de Facebook compte les visites de cette page et les touches sur «&nbsp;S’inscrire&nbsp;», avec des cookies, pour mesurer nos publicités.</p>
+</div></footer>
+<div class="barre non" id="barre"><a class="cta" href="https://gestock.babassy.com/inscription">S’inscrire</a></div>
+<script>
+/* Pixel Meta de Yéro : une visite par ouverture, et « Lead » au premier toucher de « S'inscrire ».
+   Le compte créé sur gestock.babassy.com n'est pas vu d'ici. */
+(function(w,d){
+var ID="1017824490874726",ici=location.hostname==="ybdigiora.com",c=navigator.connection||{},
+    lent=c.saveData||/[23]g/.test(c.effectiveType||""),compte=false;
+function adresse(ev){
+  var u="https://www.facebook.com/tr?id="+ID+"&ev="+ev+"&noscript=1&dl="+encodeURIComponent(location.href),
+      m=/[?&]fbclid=([^&#]+)/.exec(location.search);
+  return m?u+"&fbc=fb.1."+Date.now()+"."+m[1]:u;
+}
+/* keepalive : l'envoi se termine même si la page se ferme */
+function envoi(ev){
+  try{fetch(adresse(ev),{mode:"no-cors",credentials:"include",keepalive:true}).catch(function(){})}
+  catch(e){new Image().src=adresse(ev)}
+}
+if(ici)w.addEventListener("load",function(){setTimeout(function(){
+  /* réseau faible ou économie de données : on compte sans charger les 320 Ko de l'outil */
+  if(lent){envoi("PageView");return}
+  if(w.fbq)return;
+  var n=w.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  w._fbq=n;n.push=n;n.loaded=true;n.version="2.0";n.queue=[];n.disablePushState=true;
+  var s=d.createElement("script");s.async=true;s.src="https://connect.facebook.net/en_US/fbevents.js";d.head.appendChild(s);
+  w.fbq("set","autoConfig",false,ID);w.fbq("init",ID);w.fbq("track","PageView");
+},0)});
+/* rend le temps à attendre avant d'ouvrir l'inscription */
+function lead(){
+  if(!ici||compte)return 0;
+  compte=true;
+  try{if(sessionStorage.getItem("gestock-lead"))return 0;sessionStorage.setItem("gestock-lead","1")}catch(e){}
+  if(w.fbq&&w.fbq.callMethod){w.fbq("track","Lead",{content_name:"Gestock, bouton S'inscrire"});return 400}
+  envoi("Lead");return 60;
+}
+[].forEach.call(d.querySelectorAll("a.cta"),function(a){a.addEventListener("click",function(e){
+  if(e.ctrlKey||e.metaKey||e.shiftKey||e.button){lead();return}
+  var t=lead();
+  if(t){e.preventDefault();setTimeout(function(){location.href=a.href},t)}
+})});
+})(window,document);
+</script>
+<script>
+/* le bouton du bas se montre quand aucun autre bouton « S'inscrire » n'est à l'écran */
+(function(d){if(!("IntersectionObserver" in window))return;var vus={un:1};
+var o=new IntersectionObserver(function(es){es.forEach(function(x){vus[x.target.id]=x.isIntersecting});d.getElementById("barre").classList.toggle("non",!!(vus.un||vus.deux))});
+["un","deux"].forEach(function(i){o.observe(d.getElementById(i))})})(document);
+</script>
+</body>
+</html>
