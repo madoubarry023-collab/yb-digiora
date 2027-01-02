@@ -37,7 +37,7 @@ main.nu{padding-bottom:28px}
 :root[data-simple]{--verre:#fff;--plein:#fff;--omb:0 0 0 1px rgba(20,60,130,.1)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light])[data-simple]{--verre:#1b2c4b;--plein:#16253f;--omb:none}}
 :root[data-theme=dark][data-simple]{--verre:#1b2c4b;--plein:#16253f;--omb:none}
-:root[data-simple] body::before,:root[data-simple] #ouv::before{background:linear-gradient(var(--haut),var(--f2) 60%)}:root[data-simple] body::after{background:linear-gradient(var(--f1),var(--f2));transition:none;will-change:auto}
+:root[data-simple] body::before,:root[data-simple] #ouv::before{background:linear-gradient(var(--haut),var(--f2) 60%)}:root[data-simple] .page::before{background:linear-gradient(var(--f1),var(--f2))}:root[data-simple] body::after{background:linear-gradient(var(--f1),var(--f2));transition:none;will-change:auto}
 
 /* le haut */
 .band{position:relative}.band.cap{padding:26px 0 0}
@@ -364,6 +364,7 @@ a.go{text-decoration:none}
 <p>Concours 224 garde le moins possible. Voici quoi, à quel endroit, et comment tout effacer. <a href="#supprimer">Supprimer ton compte</a>.</p>
 <h2>Sans compte</h2>
 <p>Tes réponses, tes points, ton dossier et ton nom de joueur restent dans ton téléphone. Rien ne nous est envoyé.</p>
+<p>L'application demande seulement, de temps en temps, s'il y a une annonce ou une actualité. Google, qui les garde, voit alors l'adresse internet de ton téléphone.</p>
 <p>Si tu signales une question ou un nom, c'est toi qui envoies l'<span class="nb">e-mail</span>. Nous voyons alors ton adresse <span class="nb">e-mail</span>, et nous nous en servons seulement pour te répondre.</p>
 <h2>Avec un compte</h2>
 <ul><li><b>Ton <span class="nb">e-mail</span></b>, pour te reconnaître. Les autres joueurs ne le voient jamais.</li><li><b>Ton mot de passe</b>, protégé par Google. Nous ne pouvons pas le lire.</li><li><b>Si tu continues avec Google</b>, ton <span class="nb">e-mail</span> et le numéro de ton compte Google. Pas ton mot de passe, ni tes messages, ni tes contacts.</li><li><b>Ta sauvegarde</b>, avec ton concours, tes réponses, tes points et les cases cochées de ton dossier. Les autres joueurs ne la voient pas.</li><li><b>Ta ligne au classement</b>, avec ton nom de joueur, ton logo et tes points de la semaine. Les autres joueurs connectés la voient.</li></ul>
@@ -386,8 +387,8 @@ a.go{text-decoration:none}
 <p>Ton compte, ton <span class="nb">e-mail</span>, ta sauvegarde et tes lignes au classement. Google peut garder des copies de secours jusqu'à 180 jours.</p>
 <p>Sans compte, touche « Effacer mes réponses » dans <b>Moi</b>.</p>
 <h2>Les noms au classement</h2>
-<p>Ton nom de joueur se voit par les autres. Sont interdits : les insultes, le sexe, la haine, la violence, le nom de quelqu'un d'autre et les numéros de téléphone. YB Digiora retire un nom interdit et peut fermer le compte. Pour signaler un nom ou masquer un joueur, touche-le au classement.</p>
+<p>Ton nom de joueur se voit par les autres. Sont interdits : les insultes, le sexe, la haine, la violence, le nom de quelqu'un d'autre et les numéros de téléphone. YB Digiora retire un nom interdit et peut bloquer ou fermer le compte. Nous gardons alors l'ancien nom et le numéro du compte, pour que ce nom ne revienne pas. Pour signaler un nom ou masquer un joueur, touche-le au classement.</p>
 <h2>Qui sommes-nous ?</h2>
 <p>Concours 224 est faite par YB Digiora, en Guinée. C'est une application indépendante, sans lien avec le ministère. Une question ? Écris à <a href="mailto:bonjour@ybdigiora.com">bonjour@ybdigiora.com</a>.</p>
-<p class="s">Mise à jour le 30 décembre 2026. Si l'application change ce qu'elle garde, cette page change d'abord.</p>
+<p class="s">Mise à jour le 2 janvier 2027. Si l'application change ce qu'elle garde, cette page change d'abord.</p>
 </div></main></body></html>
